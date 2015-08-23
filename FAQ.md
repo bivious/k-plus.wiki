@@ -75,6 +75,6 @@ All your settings are stored in one folder. To find out what it is, type this in
 
 To change the location KVIrc looks for your settings folder, you just have to edit one file. The location of it depends on your OS:
 
-* Windows XP: C:\Documents and Settings\(your name)\kvirc4.ini
-* Windows Vista and later: C:\Users\(your name)\kvirc4.ini (take into account the Users part can change depending on the language of your system).
-* Linux: .kvirc4.rc inside your home folder. 
+* Windows XP: `C:\Documents and Settings\(your name)\kvirc4.ini`
+* Windows Vista and later: `C:\Users\(your name)\kvirc4.ini` (take into account the Users part can change depending on the language of your system).
+* Linux: `.kvirc4.rc` inside your home folder. 
