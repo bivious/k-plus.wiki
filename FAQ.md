@@ -19,7 +19,7 @@ The KVIrc command line can accept text in two formats: the scripting format (KVS
 You have two options:
 
 * When sending the message, hold the Ctrl key while pressing Return (Ctrl+Enter).
-* Prefix the message with \. For example: \/hello 
+* Prefix the message with `\`. For example: `\/hello`
 
 How can I connect to psyBNC/other bouncer? The connection hangs at the password request.
 
