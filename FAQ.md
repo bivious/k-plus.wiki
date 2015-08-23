@@ -21,9 +21,9 @@ You have two options:
 * When sending the message, hold the Ctrl key while pressing Return (Ctrl+Enter).
 * Prefix the message with `\`. For example: `\/hello`
 
-How can I connect to psyBNC/other bouncer? The connection hangs at the password request.
+## How can I connect to psyBNC? The connection hangs at the password request.
 
-Disable CAP support on the psyBNC server entry: From the "Settings" menu click "Configure Servers...", choose the server from the list and press the "Advanced..." button. In the last tab "Advanced" uncheck "Query advanced capabilities on connect" and press "OK": then try connecting again.
+Stop using psyBNC, and start using [ZNC](http://znc.in/).
 
 ## How do I configure the client so it makes a sound if someone calls me in a channel I'm on?
 
