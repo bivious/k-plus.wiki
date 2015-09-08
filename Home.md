@@ -16,6 +16,8 @@ We decided to introduce some policy rules on tickets, too; every bug reported by
 
 So, the first need for us is being able to reproduce the bug: take care to describe the necessary steps needed to trigger the fault condition.
 
+In order to make things clear, please add the right labels to the report, so the ticket will be catalogued and we'll know which ticket takes the precedence over others.
+
 If you are reporting a bug against a development version (currently KVIrc 4.3), please add in the description of the bug the number of the git revision.
 
 While reporting a crash, please tell us ''what you did to cause'' the crash. A ''list of steps on how to reproduce'' it would be really helpful. It would also be nice for us ''if you can attach a backtrace'' of the crash. This will speed up our work in solving the bug. If you don't know how to create a backtrace, you can get some useful information to start here: [Useful backtrace](https://github.com/kvirc/KVIrc/wiki/Useful-backtrace)
