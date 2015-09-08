@@ -10,21 +10,19 @@ Here you can report bugs or propose a new feature by submitting a new ticket, br
 
 We definitely moved our development efforts to the new 4.0 branch based on Qt4; KVIrc 3.4.2 has been deprecated and is no more officially supported.
 
-If you're going to ask for a new feature, please remember that we're going to implement feature requests only in the next 4.1 version, so any feature request created for KVIrc 4.0.x will be automatically re-targeted to KVIrc 4.1.
+If you're going to ask for a new feature, please remember that we're going to implement feature requests only in the next 4.3 version, so any feature request created will be automatically re-targeted to KVIrc 4.3.
 
 We decided to introduce some policy rules on tickets, too; every bug reported by one user will have to be confirmed or reproduced by other users in an initial period (usually 3/4 weeks). If a ticket is not reproducible by nobody after that time, it will be closed as "worksforme".
 
 So, the first need for us is being able to reproduce the bug: take care to describe the necessary steps needed to trigger the fault condition.
 
-If you are reporting a bug against a development version (currently KVIrc pre-4.1), please add in the description of the bug the number of the git revision.
+If you are reporting a bug against a development version (currently KVIrc 4.3), please add in the description of the bug the number of the git revision.
 
 While reporting a crash, please tell us ''what you did to cause'' the crash. A ''list of steps on how to reproduce'' it would be really helpful. It would also be nice for us ''if you can attach a backtrace'' of the crash. This will speed up our work in solving the bug. If you don't know how to create a backtrace, you can get some useful information to start here: [Useful backtrace](https://github.com/kvirc/KVIrc/wiki/Useful-backtrace)
 
-When including a stack trace, use this syntax to make the report readable:
+When including a stack trace, leave 4 blank spaces before any useful lines to format text and make the report readable:
 
-    ```
     stack trace goes here
-    ```
 
 # Ticket Validity
 
@@ -35,6 +33,6 @@ If your ticket matches one of these cases, it will be closed immediately as "inv
 * foreign languages: we accept tickets in English only.
 
 # Documentation
-* It's still a work-in-progress, where we will keep some questions often asked in the IRC channel. [FAQ](https://github.com/kvirc/KVIrc/wiki/FAQ)
+* It's still a work-in-progress, where we'll keep some questions often asked in the IRC channel. [FAQ](https://github.com/kvirc/KVIrc/wiki/FAQ)
 * The shortcuts are changed. If you're stuck with them, keep an eye on [Keyboard Shortcuts](https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts)
-* If you're searching for some info about the new kvirc4's kvs syntax: [Porting Scripts To Kvirc4](https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4)
+* If you're searching for some info about the new KVIrc 4's KVS syntax: [Porting Scripts To Kvirc4](https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4)
