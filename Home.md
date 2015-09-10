@@ -1,14 +1,14 @@
 # KVIrc Tracker
 
-Hi Folk,
+Hi Folks,
 
-this is the official bugtracker of the [KVIrc](http://www.kvirc.net) project.
+This is the wiki for the official bugtracker and development hub for the [KVIrc](http://www.kvirc.net) project.
 
-Here you can report bugs or propose a new feature by submitting a new ticket, browse or check the git commits.
+Here you can report bugs or propose a new feature by submitting a new ticket, browse or check the git commits, and most importantly you can submit your code contributions via pull requests.
 
 # Bugreport (ticket)
 
-We definitely moved our development efforts to the new 4.0 branch based on Qt4; KVIrc 3.4.2 has been deprecated and is no more officially supported.
+We definitely moved our development efforts to the new 4.0 branch based on Qt4; KVIrc 3.4.2 has been deprecated and is no longer officially supported.
 
 If you're going to ask for a new feature, please remember that we're going to implement feature requests only in the next 4.3 version, so any feature request created will be automatically re-targeted to KVIrc 4.3.
 
