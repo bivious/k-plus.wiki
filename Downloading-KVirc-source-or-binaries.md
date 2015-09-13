@@ -6,7 +6,7 @@
 
 ## Compiled binaries for various OS.
 
-|Operative system      |Link      |Release type      | Provider |
+|Operative system      |Link      |Cycle      | By: |
 | -------------------- | -------- | ---------------- | -------- |
 | **Windows x64 /  x86 bit**    | [http://d00p.de](http//kvirc.d00p.de/)            | Nightly |:**d00p**:|
 | **Ubuntu  15.04 LTS / 15.04** | ```sudo add-apt-repository ppa:alex-p/kvirc```      | Nightly |:**Alex P.**|
