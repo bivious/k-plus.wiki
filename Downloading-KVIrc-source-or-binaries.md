@@ -1,0 +1,50 @@
+## Source downloads (Master)
+
+    $ git clone https://github.com/kvirc/KVIrc.git
+
+    $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
+
+## Pre-compiled x86 and x64 bit binaries for: 
+
+|OS      |Link      |Cycle      |
+| -------------------- | -------- | ---------------- | -------- |
+|Windows|[kvirc.d00p.de](http://kvirc.d00p.de)|Nightly
+|Ubuntu| ```sudo add-apt-repository ppa:alex-p/kvirc```|Nightly
+|Debian|```deb http://notesalexp.org/kvirc/jessie/ jessie main```|Nightly
+|Debian|```deb http://notesalexp.org/kvirc/stretch/ stretch main```|Nightly
+|Debian|```deb http://notesalexp.org/kvirc/ssid/ sid main```|Nightly
+
+###### Ubuntu instructions
+Add the ppa to your system update and install.
+```
+$ sudo add-apt-repository ppa:alex-p/kvirc
+$ apt-get update
+$ sudo apt-get install kvirc
+```
+**Note:** Only Ubuntu 14.04 LTS and 15.05 builds available. Other OS's requires manual compilation at this time.
+
+###### Debian instructions:
+```bash
+$ sudo nano /etc/apt/sources.list
+```
+* Add the link above for your current release e.g.  
+```bash
+deb http://notesalexp.org/kvirc/codename/ codename main
+```
+* Save and close sources.list and run the following commands:
+```bash
+$ wget -O - http://notesalexp.org/kvirc/alexp_key.asc | apt-key add -
+$ apt-get update
+$ sudo apt-get install kvirc
+```
+#### Notes
+
+If your preferred OS is not listed above please refer to the [Linux INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL.txt) or [OS X INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL-MacOS.txt) files for compilations instructions.
+
+If you are familiar with source code packaging and providing / maintaining repositories for your preferred distro, you can instead help us extend the availability list above.
+
+Chat to us in IRC [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) on freenode.net
+
+##### Special thanks to:
+d00p and Alex P. for providing the facilities to help spreading KVIrc to the masses.  
+Also a ongoing thank you to all that contribute to make KVIrc better.
