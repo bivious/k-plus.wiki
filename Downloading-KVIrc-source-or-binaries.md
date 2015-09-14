@@ -15,7 +15,7 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 |Ubuntu| [KVIrc ppa](https://launchpad.net/~alex-p/+archive/ubuntu/kvirc)|Nightly
 |Debian|```deb http://notesalexp.org/kvirc/jessie/ jessie main```|Nightly
 |Debian|```deb http://notesalexp.org/kvirc/stretch/ stretch main```|Nightly
-|Debian|```deb http://notesalexp.org/kvirc/ssid/ sid main```|Nightly
+|Debian|```deb http://notesalexp.org/kvirc/sid/ sid main```|Nightly
 
 ###### Ubuntu instructions
 Add the ppa to your system update and install.
