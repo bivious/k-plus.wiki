@@ -7,7 +7,7 @@ Via tarball
 ```bash
 $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 ```
-## Pre-compiled 32-bit or 64-bit binaries for: 
+## Pre-compiled nightly 32-bit or 64-bit binaries for: 
 
 |OS      |Details      |Cycle      |
 | --- | --- | --- |
