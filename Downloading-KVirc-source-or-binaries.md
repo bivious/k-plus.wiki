@@ -6,13 +6,13 @@
 
 ## Pre-compiled x86 and x64 bit binaries for: 
 
-|OS      |Link      |Cycle      | By: |
+|OS      |Link      |Cycle      |
 | -------------------- | -------- | ---------------- | -------- |
-|Windows|[http://d00p.de](http//kvirc.d00p.de/)|Nightly|d00p|
-|Ubuntu| ```sudo add-apt-repository ppa:alex-p/kvirc```|Nightly|Alex P.|
-|Debian|```deb http://notesalexp.org/kvirc/jessie/ jessie main```|Nightly|Alex P.|
-|Debian|```deb http://notesalexp.org/kvirc/stretch/ stretch main```|Nightly |Alex P.|
-|Debian|```deb http://notesalexp.org/kvirc/ssid/ sid main```|Nightly|Alex P.|
+|Windows|[http://d00p.de](http//kvirc.d00p.de/)|Nightly
+|Ubuntu| ```sudo add-apt-repository ppa:alex-p/kvirc```|Nightly
+|Debian|```deb http://notesalexp.org/kvirc/jessie/ jessie main```|Nightly
+|Debian|```deb http://notesalexp.org/kvirc/stretch/ stretch main```|Nightly
+|Debian|```deb http://notesalexp.org/kvirc/ssid/ sid main```|Nightly
 
 ###### Ubuntu instructions
 Add the ppa to your system update and install.
@@ -21,7 +21,7 @@ $ sudo add-apt-repository ppa:alex-p/kvirc
 $ apt-get update
 $ sudo apt-get install kvirc
 ```
-**Note:** Only Ubuntu 14.04 LTS and 15.05 builds available. Anything else requires compile.
+**Note:** Only Ubuntu 14.04 LTS and 15.05 builds available. Other OS's requires manual compilation at this time.
 
 ###### Debian instructions:
 ```bash
@@ -39,11 +39,12 @@ $ sudo apt-get install kvirc
 ```
 #### Notes
 
-If your preferred OS is not listed above please refer to the [Linux INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL.txt) file for compilations instructions.
+If your preferred OS is not listed above please refer to the [Linux INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL.txt) or [OS X INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL-MacOS.txt) files for compilations instructions.
 
-If you are familiar with packaging and providing / maintaining repositories for your preferred distro, you can instead help us extend the availability list above.
+If you are familiar with source code packaging and providing / maintaining repositories for your preferred distro, you can instead help us extend the availability list above.
 
 Chat to us in IRC [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) on freenode.net
 
 ##### Special thanks to:
-d00p and Alex P. for providing the facilities to help spreading KVIrc to the masses. Also a ongoing thank you to all that contribute to make KVIrc better.
+d00p and Alex P. for providing the facilities to help spreading KVIrc to the masses.  
+Also a ongoing thank you to all that contribute to make KVIrc better.
