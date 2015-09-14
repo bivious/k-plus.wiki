@@ -1,15 +1,18 @@
 ## Source downloads (Master)
-
-    $ git clone https://github.com/kvirc/KVIrc.git
-
-    $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
-
+Via Git
+```bash
+$ git clone https://github.com/kvirc/KVIrc.git
+```
+Via tarball
+```bash
+$ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
+```
 ## Pre-compiled x86 and x64 bit binaries for: 
 
-|OS      |Link      |Cycle      |
-| -------------------- | -------- | ---------------- | -------- |
+|OS      |Details      |Cycle      |
+| --- | --- | --- |
 |Windows|[kvirc.d00p.de](http://kvirc.d00p.de)|Nightly
-|Ubuntu| ```sudo add-apt-repository ppa:alex-p/kvirc```|Nightly
+|Ubuntu| [KVIrc ppa](https://launchpad.net/~alex-p/+archive/ubuntu/kvirc)|Nightly
 |Debian|```deb http://notesalexp.org/kvirc/jessie/ jessie main```|Nightly
 |Debian|```deb http://notesalexp.org/kvirc/stretch/ stretch main```|Nightly
 |Debian|```deb http://notesalexp.org/kvirc/ssid/ sid main```|Nightly
