@@ -8,7 +8,7 @@
 
 |OS      |Link      |Cycle      |
 | -------------------- | -------- | ---------------- | -------- |
-|Windows|[http://d00p.de](http//kvirc.d00p.de/)|Nightly
+|Windows|[kvirc.d00p.de](http://kvirc.d00p.de)|Nightly
 |Ubuntu| ```sudo add-apt-repository ppa:alex-p/kvirc```|Nightly
 |Debian|```deb http://notesalexp.org/kvirc/jessie/ jessie main```|Nightly
 |Debian|```deb http://notesalexp.org/kvirc/stretch/ stretch main```|Nightly
