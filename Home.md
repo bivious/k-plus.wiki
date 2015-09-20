@@ -22,9 +22,11 @@ If you are reporting a bug against a development version (currently KVIrc 4.3), 
 
 While reporting a crash, please tell us ''what you did to cause'' the crash. A ''list of steps on how to reproduce'' it would be really helpful. It would also be nice for us ''if you can attach a backtrace'' of the crash. This will speed up our work in solving the bug. If you don't know how to create a backtrace, you can get some useful information to start here: [Useful backtrace](https://github.com/kvirc/KVIrc/wiki/Useful-backtrace)
 
-When including a stack trace, leave 4 blank spaces before any useful lines to format text and make the report readable:
+When including a stack trace, use this syntax to make the report readable:
 
+    ```
     stack trace goes here
+    ```
 
 # Ticket Validity
 
