@@ -24,7 +24,7 @@ $ sudo add-apt-repository ppa:alex-p/kvirc
 $ apt-get update
 $ sudo apt-get install kvirc
 ```
-**Note:** Only Ubuntu 14.04 LTS and 15.05 builds available. Other OS's requires manual compilation at this time.
+**Note:** Only Ubuntu 14.04 LTS and 15.05 nightly builds available at this time. Other OS's requires manual compilation at this time.
 
 ###### Debian instructions:
 ```bash
