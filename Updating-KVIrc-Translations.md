@@ -1,4 +1,4 @@
-### Updating Translations
+### Source <—> Transifex Workflow
 
 Developers should be able to add and change tr("xxx") in ```*.cpp``` or ```*.h``` files without caring about translations.
 
