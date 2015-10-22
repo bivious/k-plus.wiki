@@ -12,10 +12,9 @@ Sometimes (e.g. every X weeks, a month before a release, or anytime) a developer
  * Commit the updated pot and po files and open a PR
 
 ----
-```
   Note: typo and other fixes should take place only in the cpp files, and they will obviously break old
-  translations.
-  Since KVIrc translations are handled in an external site (Transifex),
+  translations.  
+  Since KVIrc translations are handled in an external site (Transifex),  
   any modification made to .po files will be overwritten the next time translations are synced from transifex.
-```
+
 ----
