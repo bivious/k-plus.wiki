@@ -77,4 +77,34 @@ To change the location KVIrc looks for your settings folder, you just have to ed
 
 * Windows XP: `C:\Documents and Settings\(your name)\kvirc4.ini`
 * Windows Vista and later: `C:\Users\(your name)\kvirc4.ini` (take into account the Users part can change depending on the language of your system).
-* Linux: `.kvirc4.rc` inside your home folder. 
+* Linux: `.kvirc4.rc` inside your home folder.
+
+## Why does Numpad Enter behave like spacebar in Linux?
+
+The issue was reported in [#1655](https://github.com/kvirc/KVIrc/issues/1655), this however, is a OS issue and not a KVIrc issue. To fix read below.
+
+Type ```xev``` command on a terminal and press **normal enter** followed by **numbpad enter** key.  
+You should get some output similar to:
+
+**Numbpad Enter**
+```
+KeyRelease event, serial 37, synthetic NO, window 0x3800001,
+    root 0x17b, subw 0x3800002, time 12012706, (38,47), root:(640,487),
+    state 0x10, keycode 104 (keysym 0xff8d, KP_Enter), same_screen YES,
+"   XLookupString gives 1 bytes: (0d) "
+    XFilterEvent returns: False
+```
+
+**Normal Enter**
+```
+KeyRelease event, serial 37, synthetic NO, window 0x3800001,
+    root 0x17b, subw 0x3800002, time 12008930, (38,47), root:(640,487),
+    state 0x10, keycode 36 (keysym 0xff0d, Return), same_screen YES,
+"   XLookupString gives 1 bytes: (0d) "
+    XFilterEvent returns: False
+```
+
+**To fix this type in a terminal**
+```xmodmap -e "keycode 104 = Return"```
+
+The fix will last for the session only, you can use your preferred method to make this workaround survive reboots. Enjoy :+1: 
