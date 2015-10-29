@@ -20,7 +20,7 @@ It is shown like this:
 
 ![screen shot 2015-10-29 at 09 37 14](https://cloud.githubusercontent.com/assets/1001553/10813658/e580f96a-7e20-11e5-9f5b-e8dba6ba75a4.png)
 
-- You add some code to that alias:
+You add some code to that alias:
 
 ![screen shot 2015-10-29 at 09 37 47](https://cloud.githubusercontent.com/assets/1001553/10813663/ed933ece-7e20-11e5-9047-fb0aa16cbdd0.png)
 
