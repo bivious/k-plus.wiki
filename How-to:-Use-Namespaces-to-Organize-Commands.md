@@ -1,5 +1,5 @@
 #### Introduction
-Sometimes you create server or channel specific Alias that is meant only for a specific usage, to aid in personal organization you may use namespaces to help you keep things organised.
+Sometimes you create server or channel specific alias that area only meant for a specific use. To aid in personal organization, you may use namespaces to help you keep things organised.
 
 ##### How to 
 First, in the alias editor, you create the namespace by right-clicking the alias list:
