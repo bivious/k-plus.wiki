@@ -1,5 +1,5 @@
 # Frequently asked questions
-## How can I hide the join/part/quit messages?
+### How can I hide the join/part/quit messages?
 
 Above the nicklist you can find a little green arrow, click on it and a menu will appear there. The second icon from left is the ›split view‹—click on it and the channel window will be splitted into a text part and a part for the join/part/quit messages. You can resize the window to fit your likings.
 
@@ -48,7 +48,7 @@ Alright, if you are certain about it, copy and then paste each one of these line
 
 Avatars are disabled now. If you want to delete the avatars you already downloaded, type /echo $file.localdir(avatars) and then delete the contents of that folder.
 
-## Clicking URLs doesn't work anymore after upgrading, what's up?
+### Clicking URLs doesn't work anymore after upgrading, what's up?
 
 Type this in any channel: `/event(OnURLLinkClick,default) { openurl $0; }`
 
@@ -71,7 +71,7 @@ If you have UAC enabled (default setting) and KVIrc is installed in the "Program
 
 All your settings are stored in one folder. To find out what it is, type this in any window: `/echo $file.localdir`
 
-## How can I move the location of my settings folder?
+### How can I move the location of my settings folder?
 
 To change the location KVIrc looks for your settings folder, you just have to edit one file. The location of it depends on your OS:
 
@@ -79,7 +79,7 @@ To change the location KVIrc looks for your settings folder, you just have to ed
 * Windows Vista and later: `C:\Users\(your name)\kvirc4.ini` (take into account the Users part can change depending on the language of your system).
 * Linux: `.kvirc4.rc` inside your home folder.
 
-## Why does Numpad Enter behave like spacebar in Linux?
+### Why does Numpad Enter behave like spacebar in Linux?
 
 The issue was reported in [#1655](https://github.com/kvirc/KVIrc/issues/1655), this however, is a OS issue and not a KVIrc issue. To fix read below.
 
