@@ -1,5 +1,3 @@
-# KVIrc Tracker
-
 Hi Folks,
 
 This is the wiki for the official bugtracker and development hub for the [KVIrc](http://www.kvirc.net) project.
