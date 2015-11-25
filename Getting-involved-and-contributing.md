@@ -9,16 +9,19 @@ Every level of contribution is precious: from two-line patches to core feature i
 
 For more information read [Contributing code to KVIrc's-repository](https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository)
 
-#### Contributing artwork
+#### Contributing themes / artwork
 
-The "V" in KVIrc stands for "Visual". Graphics help the users in navigating the program interface and recognizing quickly the many functions the program provides. We need variations of icon themes, dialog images, splash-screens, logos, a mascot character... 
+The "V" in KVIrc stands for "Visual". graphics help the users in navigating the program interface and recognizing quickly the many functions the program provides. We need variations of icon themes, dialog images, splash-screens, logos or even a mascot character...
+
+Themes are also a way to make contributions in this area, you can do so by submitting your themes or by taking your favorite theme and making it compatible with KVIrc 4.3 via [pull request](https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository#general-guidelines-for-creating-pull-requests)
 
 #### Contributing documentation
 
 Documentation is as important as the program itself.
 Many KVIrc features are invisible to the average user just because they're not mentioned in any publicly available document.
 Contributing documentation means: collecting FAQs and putting them in a readable and searchable form, writing documents about specific features, writing tutorials.
-A well-written "introduction to KVIrc for beginners" is needed (this could be a sort of introduction to IRC too).
+
+A good way to get started is extending this Wiki or updating the documentation included with the source code.
 
 #### Translating KVIrc messages
 
