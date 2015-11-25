@@ -10,6 +10,7 @@
 * [Keyboard shortcuts][howto2]
 * [Porting scripts][howto3]
 * [Updating translations][howto4]
+* [Grabbing a stacktrace][howto5]
 
 [home]: https://github.com/kvirc/KVIrc/wiki
 [faq]: https://github.com/kvirc/KVIrc/wiki/FAQ
@@ -21,3 +22,4 @@
 [howto2]: https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts
 [howto3]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4
 [howto4]: https://github.com/kvirc/KVIrc/wiki/Updating-KVIrc's-translations
+[howto5]: https://github.com/kvirc/KVIrc/wiki/Grabbing-a-useful-backtrace
