@@ -35,7 +35,8 @@ If your ticket matches one of these cases, it will be closed immediately as "inv
 * Foreign languages: we accept tickets in English only.
 
 ## Documentation
-* It's still a work-in-progress, where we'll keep some questions often asked in the IRC channel. [FAQ](https://github.com/kvirc/KVIrc/wiki/FAQ)
+* It's still a work-in-progress, where we'll keep some questions often asked in the IRC channel.  
+   * [FAQ](https://github.com/kvirc/KVIrc/wiki/FAQ)
 * The shortcuts are changed. If you're stuck with them, keep an eye on:  
    * [Keyboard Shortcuts](https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts)
 * If you're searching for some info about the new KVIrc 4's KVS syntax:  
