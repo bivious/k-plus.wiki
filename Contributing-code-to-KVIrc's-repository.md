@@ -1,6 +1,6 @@
 ### Introduction
 
-**KVIrc** now uses Github for development, i.e. for *pull requests* and the review of such code.   
+[KVIrc](https://github.com/kvirc/KVIrc) and related projects ([KVIrc website](https://github.com/kvirc/kvirc-www), [KVIrc themes](https://github.com/kvirc/kvirc-themes) and [KVIrc scripts](https://github.com/kvirc/kvirc-scripts)) now all use Github for development, i.e. for *pull requests* and the review of such code.   
 Not familiar with Git? Start by looking at Github's [collaborating pages](https://help.github.com/categories/collaborating/).
 
 ###### General guidelines for creating pull requests:
@@ -18,10 +18,10 @@ Not familiar with Git? Start by looking at Github's [collaborating pages](https:
    and [configure the remote](https://help.github.com/articles/configuring-a-remote-for-a-fork/):
 
    ```bash
-   # Clone your fork of KVIrc's repo into the current directory in terminal
-   git clone git@github.com:<your github username>/xbmc.git kvirc
+   # Clone your fork of your chosen KVIrc's repo into the current directory in terminal
+   git clone git@github.com:<your GitHub username>/xbmc.git my-kvirc
    # Navigate to the newly cloned directory
-   cd kvirc
+   cd my-kvirc 
    # Assign the original repo to a remote called "upstream"
    git remote add upstream https://github.com/kvirc/KVIrc.git
    ```
