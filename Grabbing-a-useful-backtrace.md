@@ -1,4 +1,4 @@
-## How To Create An Useful BackTrace
+## How to create an useful backTrace
 
 A backtrace (or stack trace) is a simple textual log of what a software is doing in that exact moment. For developers, having a backtrace of KVIrc in the moment when a bug occurs means being able to understand where the bug is situated in the source code (and eventually solve it).
 
@@ -18,7 +18,7 @@ make
 (sudo) make install
 ```
 
-Once you have a debug-enabled version of KVIrc installed, you can start KVIrc from inside gdb, The Gnu DeBugger: call gdb passing kvirc as a parameter
+Once you have a debug-enabled version of KVIrc installed, you can start KVIrc from inside gdb, The Gnu debugger: call gdb passing kvirc as a parameter
 
 ```
 bash-3.1# gdb kvirc
