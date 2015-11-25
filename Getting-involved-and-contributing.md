@@ -7,6 +7,8 @@ The main task is obviously code writing. The development of the KVIrc core and e
 The KVIrc GUI uses the Qt library (and eventually KDE) thus some knowledge of these libraries might be needed too. There are many areas of interest in the source tree: networking, cryptography, data compression, language parsers...
 Every level of contribution is precious: from two-line patches to core feature implementation and maintenance.
 
+For more information read [Contributing code to KVIrc's-repository](https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository)
+
 #### Contributing artwork
 
 The "V" in KVIrc stands for "Visual". Graphics help the users in navigating the program interface and recognizing quickly the many functions the program provides. We need variations of icon themes, dialog images, splash-screens, logos, a mascot character... 
