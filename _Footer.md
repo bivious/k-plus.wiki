@@ -1,0 +1,1 @@
+KVIrc Wiki - © 2015 The KVIrc Development Team 
