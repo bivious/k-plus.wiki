@@ -2,8 +2,8 @@
 
 We have moved our development efforts to the new 4.3 branch based on Qt4/Qt5; KVIrc 3.4.2 has been deprecated and is no longer officially supported.
 
-Below find outlined some requirements for submitting bug reports.
-Ticket validity is enforced at our own discretion on a case by case basis.
+Below find outlined some requirements for submitting bug reports.  
+:information_source: Ticket validity is enforced at our own discretion on a case by case basis.
 
 ### Information required when making a bug-report via [Github issues](https://github.com/kvirc/KVIrc/issues).
 We need basic information in order for us to efficiently provide you with the necessary support you require and even find a solution for your issue. So help us to help you. :)
@@ -33,5 +33,21 @@ Again the best you can do is provide as much info as possible, but tell us the f
 1. Describe your issue in some detail.
 2. Provide operative system Information e.g. Windows XP,7,8 etc. or Linux Ubuntu, Mandriva, Debian etc. or OS X Lion, Yosemite, etc.
 3. Type ```/say /$version``` followed by *Enter*.
-4. Be patient; wait for a reply from on of our friendly community members or a KVIrc Developmnet Team person.
+4. Be patient; wait for a reply from on of our friendly community members or a KVIrc Development Team person.
+
+### Ticket validity
+
+:flags: Foreign languages: we accept tickets in English only.
+
+Every bug reported will have to be confirmed or reproduced by other users in an initial period (usually 3/4 weeks). If a ticket is not reproducible by nobody after that time, it will be closed as "works for me".
+
+If your ticket matches one of these cases below, it will be closed immediately as **Invalid**
+
+* Duplicate report: the bug has already been reported in another ticket; if the ticket was already closed, ask to reopen it.
+* Old KVIrc version: the bug is reported against an outaded KVIrc version.
+* Bogus/without information: the ticket is as short as "I can't make it work" and offers no useful information
+
+
+
+
 
