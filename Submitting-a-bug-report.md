@@ -1,0 +1,37 @@
+## Preface
+
+We have moved our development efforts to the new 4.3 branch based on Qt4/Qt5; KVIrc 3.4.2 has been deprecated and is no longer officially supported.
+
+Below find outlined some requirements for submitting bug reports.
+Ticket validity is enforced at our own discretion on a case by case basis.
+
+### Information required when making a bug-report via [Github issues](https://github.com/kvirc/KVIrc/issues).
+We need basic information in order for us to efficiently provide you with the necessary support you require and even find a solution for your issue. So help us to help you. :)
+
+1. Enter a descriptive title for the bug-report i.e. something it describes the issue your facing.
+2. Try to describe your issue in a detailed manner and **list** the necessary steps to reproduce issue or crash.
+3. Type ```/about.config```on KVIrc and copy & paste the details from the *Executable Information* tab into your bug-report. 
+
+Use this syntax to make the report readable:
+
+    ```
+    Executable Information
+    ```
+
+:bulb: Include any screenshot(s) (drag and drop to Github issue box) that help us visualize the issue you're facing.
+
+:warning: When reporting a crash, please attach a backtrace of the crash (if possible). This will speed up our work in solving the bug. If you don't know how to create a backtrace, read the following page: [Useful backtrace](https://github.com/kvirc/KVIrc/wiki/Useful-backtrace)
+
+    ```
+    stack trace goes here
+    ```
+
+### Information required when making a bug-report via **IRC** [#KVIrc](https://webchat.freenode.net/?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) channel on freenode.
+
+Again the best you can do is provide as much info as possible, but tell us the following:
+
+1. Describe your issue in some detail.
+2. Provide operative system Information e.g. Windows XP,7,8 etc. or Linux Ubuntu, Mandriva, Debian etc. or OS X Lion, Yosemite, etc.
+3. Type ```/say /$version``` followed by *Enter*.
+4. Be patient; wait for a reply from on of our friendly community members or a KVIrc Developmnet Team person.
+
