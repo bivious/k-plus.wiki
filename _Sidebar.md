@@ -6,7 +6,9 @@
 * [Downloads][downloads]  
 
 ##### Guides
-+ [Organizing aliases][howto1]
+
+* [Submiting a bug report][howto0]
+* [Organizing aliases][howto1]
 * [Keyboard shortcuts][howto2]
 * [Porting scripts][howto3]
 * [Updating translations][howto4]
@@ -18,6 +20,7 @@
 [getstuckin]: https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing
 [downloads]: https://github.com/kvirc/KVIrc/wiki/Downloading-KVIrc's-nightly-source-or-binaries
 
+[howto0]: https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report
 [howto1]: https://github.com/kvirc/KVIrc/wiki/How-to:-Use-namespaces-to-organise-aliases
 [howto2]: https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts
 [howto3]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4
