@@ -7,12 +7,19 @@
 
 ##### Guides
 
-* [Submiting a bug report][howto0]
+* [Submitting a bug report][howto0]
 * [Organizing aliases][howto1]
 * [Keyboard shortcuts][howto2]
 * [Porting scripts][howto3]
 * [Updating translations][howto4]
 * [Grabbing a stacktrace][howto5]
+
+##### Related
+
+* [KVIrc - Project FAQ][related0]
+* [Further information][related1]
+
+-----
 
 [home]: https://github.com/kvirc/KVIrc/wiki
 [faq]: https://github.com/kvirc/KVIrc/wiki/FAQ
@@ -26,3 +33,6 @@
 [howto3]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4
 [howto4]: https://github.com/kvirc/KVIrc/wiki/Updating-KVIrc's-translations
 [howto5]: https://github.com/kvirc/KVIrc/wiki/Grabbing-a-useful-backtrace
+
+[related0]: https://github.com/kvirc/KVIrc/blob/master/doc/FAQ
+[related1]: https://github.com/kvirc/KVIrc/tree/master/doc
