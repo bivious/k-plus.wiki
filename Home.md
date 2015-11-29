@@ -16,9 +16,9 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 
 ### Quick links
 
-| ![img-bug notice][img-bug notice] |   ![img-pull-req][img-pull-req]   |      ![img-team][img-team]     | ![img-help][img-help] |
-|  :-----------------------------:	|  :-----------------------------:  | :---------------------------:  |  :---------------:  |
-| [Submitting a bug report][howto0] | [Contributing via PR][contribute] | [Getting involved][getstuckin] | [Read our FAQ][faq] |
+| [![img-bug notice][img-bug notice]][howto0] | [![img-pull-req][img-pull-req]][contribute] | [![img-team][img-team]][getstuckin] | [![img-help][img-help]][faq] |
+|  :---------------------------------------:  |  :---------------------------------------:  | :--------------------------------:  |  :------------------------:  |
+|    **[Submitting a bug report][howto0]**    |     **[Contributing via PR[contribute]**    | **[Getting involved][getstuckin]**  |   **[Read our FAQ][faq]**    |
 
 <!--
          |         |         |         |         |         |
