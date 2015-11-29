@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png?raw=true" alt="The  KVIrc Github Wiki"/>
+  <img src="https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png?raw=true" alt="The KVIrc Github Wiki"/>
 </p>
 
 ### Welcome to the KVIrc Github Wiki
@@ -11,15 +11,20 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 # **This Wiki is**
 
 <p align="center">
-  <img src="https://github.com/kvirc/KVIrc/wiki/images/under-construction.jpg?raw=true" alt="The  KVIrc Github Wiki"/>
+  <img src="https://github.com/kvirc/KVIrc/wiki/images/under-construction.jpg?raw=true" alt="Under construction, what you see does not represent the finished work."/>
 </p>
 
 ### Quick links
 
-| ![bug notice][bug notice] | ![develop][develop]  |       |       |         |       |       |       |       |     |
-|  ---	|  ---	|  ---	|  ---	|  :---:  |  ---  |  ---  |  ---  |  ---  | --- |
-|[Submitting a bug report][howto0]|[Contributing via PR][contribute]|       |       |         |       |       |       |       |     |
+| ![img-bug notice][img-bug notice] |   ![img-pull-req][img-pull-req]   |      ![img-team][img-team]     | ![img-help][img-help] |
+|  :-----------------------------:	|  :-----------------------------:  | :---------------------------:  |  :---------------:  |
+| [Submitting a bug report][howto0] | [Contributing via PR][contribute] | [Getting involved][getstuckin] | [Read our FAQ][faq] |
 
+<!--
+         |         |         |         |         |         |
+  :---:  |  :---:  |  :---:  |  :---:  |  :---:  |  :---:  |
+         |         |         |         |         |         |
+-->
 <!-- Below here are shortcuts to current wiki pages, this is taken from _sidebar at this time -->
 
 [home]: https://github.com/kvirc/KVIrc/wiki
@@ -39,9 +44,30 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 [related1]: https://github.com/kvirc/KVIrc/tree/master/doc
 
 <!-- Below here are shortcuts to images -->
-<!-- Usage: [image name][shortcut] -->
+<!-- Usage: ![alt text][shortcut-name] -->
 
-[header]: https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png
-[bug notice]: https://github.com/kvirc/KVIrc/wiki/images/bug_notice.png
-[develop]: https://github.com/kvirc/KVIrc/wiki/images/develop.png
-[under construction]: https://github.com/kvirc/KVIrc/wiki/images/under-construction.jpg
+[img-wiki header]: https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png
+[img-bug notice]: https://github.com/kvirc/KVIrc/wiki/images/bug_notice.png
+[img-develop]: https://github.com/kvirc/KVIrc/wiki/images/develop.png
+[img-pull-req]: https://github.com/kvirc/KVIrc/wiki/images/pull-req.png
+[img-team]: https://github.com/kvirc/KVIrc/wiki/images/team.png
+[img-bug go]: https://github.com/kvirc/KVIrc/wiki/images/bug_go.png
+[img-contact email]: https://github.com/kvirc/KVIrc/wiki/images/contact_email.png
+[img-direction]: https://github.com/kvirc/KVIrc/wiki/images/direction.png
+[img-fork]: https://github.com/kvirc/KVIrc/wiki/images/fork.png
+[img-help]: https://github.com/kvirc/KVIrc/wiki/images/help.png
+[img-home]: https://github.com/kvirc/KVIrc/wiki/images/home.png
+[img-idea]: https://github.com/kvirc/KVIrc/wiki/images/idea.png
+[img-information]: https://github.com/kvirc/KVIrc/wiki/images/information.png
+[img-ubuntu]: https://github.com/kvirc/KVIrc/wiki/images/ubuntu.png
+[img-debian]: https://github.com/kvirc/KVIrc/wiki/images/debian.png
+[img-windows]: https://github.com/kvirc/KVIrc/wiki/images/windows.png
+[img-construction]: https://github.com/kvirc/KVIrc/wiki/images/construction.png
+[img-lrg-under construction]: https://github.com/kvirc/KVIrc/wiki/images/under-construction.jpg
+
+<!--
+[img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
+[img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
+[img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
+[img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
+-->
