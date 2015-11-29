@@ -1,8 +1,8 @@
 ##### Main
 * [Home][home]
 * [FAQ][faq]
-* [Contributing via PR][contribute]
 * [Getting involved][getstuckin]
+* [Contributing via PR][contribute]
 * [Downloads][downloads]  
 
 ##### Guides
@@ -19,12 +19,12 @@
 * [KVIrc - Project FAQ][related0]
 * [Further information][related1]
 
------
+#
 
 [home]: https://github.com/kvirc/KVIrc/wiki
 [faq]: https://github.com/kvirc/KVIrc/wiki/FAQ
-[contribute]: https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository
 [getstuckin]: https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing
+[contribute]: https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository
 [downloads]: https://github.com/kvirc/KVIrc/wiki/Downloading-KVIrc's-nightly-source-or-binaries
 
 [howto0]: https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report
