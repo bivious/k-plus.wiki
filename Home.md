@@ -1,13 +1,12 @@
 
-||||   	|   	![kvirc-temp-wiki](https://cloud.githubusercontent.com/assets/3521959/11452986/d4811b98-95f1-11e5-9d73-fb160d6a25b4.png)|   	||||
-|---	|---	|---	|---	|:-:	|---	|---	|---	|---	|---|
+||||   	|   	![kvirc-wiki](https://cloud.githubusercontent.com/assets/3521959/11456992/211119f2-9694-11e5-9e96-e20562a518fe.png)|   	||||
+|  ---	|  ---	|  ---	|  ---	|  :---:  |  ---  |  ---  |  ---  |  ---  | --- |
 
 
 ### Welcome to the KVIrc Github Wiki
 
-This is the official Wiki for the official development and bug-tracker hub for the [KVIrc](http://www.kvirc.net) projects.
+This is the official Wiki for the development and bug-tracker hub for KVIrc and associated projects.
 
-Here you can report bugs or propose new features by submitting a new ticket, browse or check the Git commits, and most importantly you can submit your code contributions via [pull requests](https://github.com/kvirc/KVIrc/wiki/Home/_edit#submitting-pull-requests).
-
+From reporting bugs or proposing new features by opening a new issue to browsing or checking the Git commits history, and most importantly submitting your own code contributions via pull request is all a few clicks away.
 
 
