@@ -11,9 +11,9 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 
 ### Quick links
 
-[under construction][under construction]
+![under construction][under construction]
 
-| [bug notice][bug notice] | [develop][develop]  |       |       |         |       |       |       |       |     |
+| ![bug notice][bug notice] | ![develop][develop]  |       |       |         |       |       |       |       |     |
 |  ---	|  ---	|  ---	|  ---	|  :---:  |  ---  |  ---  |  ---  |  ---  | --- |
 |[Submitting a bug report][howto0]|[Contributing via PR][contribute]|       |       |         |       |       |       |       |     |
 
