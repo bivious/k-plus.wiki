@@ -1,5 +1,5 @@
 
-||||   	|   	![kvirc-wiki](https://cloud.githubusercontent.com/assets/3521959/11456992/211119f2-9694-11e5-9e96-e20562a518fe.png)|   	||||
+||||   	|   	![kvirc-wiki](https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png)|   	||||
 |  ---	|  ---	|  ---	|  ---	|  :---:  |  ---  |  ---  |  ---  |  ---  | --- |
 
 
@@ -10,3 +10,4 @@ This is the official Wiki for the development and bug-tracker hub for KVIrc and 
 From reporting bugs or proposing new features by opening a new issue to browsing or checking the Git commits history, and most importantly submitting your own code contributions via pull request is all a few clicks away.
 
 
+|  ---	|  ---	|  ---	|  ---	|  :---:  |  ---  |  ---  |  ---  |  ---  | --- |
