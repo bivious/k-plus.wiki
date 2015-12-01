@@ -9,13 +9,13 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 ```
 ## Pre-compiled nightly 32-bit or 64-bit binaries for: 
 
-|OS      |Details      |Cycle      |
-| --- | --- | --- |
-|Windows|[kvirc.d00p.de](http://kvirc.d00p.de)|Nightly
-|Ubuntu| [KVIrc ppa](https://launchpad.net/~alex-p/+archive/ubuntu/kvirc)|Nightly
-|Debian|```deb http://notesalexp.org/kvirc/jessie/ jessie main```|Nightly
-|Debian|```deb http://notesalexp.org/kvirc/stretch/ stretch main```|Nightly
-|Debian|```deb http://notesalexp.org/kvirc/sid/ sid main```|Nightly
+| OS                          | Details                                                          | Cycle                       |
+| :-------------------------- | :--------------------------------------------------------------: | :-------------------------- |
+| ![img-windows][img-windows] | [kvirc.d00p.de](http://kvirc.d00p.de)                            | ![img-nightly][img-nightly] |
+| ![img-ubuntu][img-ubuntu]   | [KVIrc ppa](https://launchpad.net/~alex-p/+archive/ubuntu/kvirc) | ![img-nightly][img-nightly] |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```        | ![img-nightly][img-nightly] |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/stretch/ stretch main```      | ![img-nightly][img-nightly] |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```              | ![img-nightly][img-nightly] |
 
 ###### Ubuntu instructions
 Add the ppa to your system update and install.
@@ -52,3 +52,14 @@ Chat to us in IRC [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels
 ##### Special thanks to:
 d00p and Alex P. for providing the facilities to help spreading KVIrc to the masses.  
 Also a ongoing thank you to all that contribute to make KVIrc better.
+
+
+<!-- These are all invisible to the reader but essential to making all the markdown above work  -->
+<!-- Below here are shortcuts to images -->
+<!-- Usage: ![alt text][shortcut-name] -->
+
+[img-apple]: https://github.com/kvirc/KVIrc/wiki/images/apple.png
+[img-debian]: https://github.com/kvirc/KVIrc/wiki/images/debian.png
+[img-nightly]: https://github.com/kvirc/KVIrc/wiki/images/nightly.png
+[img-ubuntu]: https://github.com/kvirc/KVIrc/wiki/images/ubuntu.png
+[img-windows]: https://github.com/kvirc/KVIrc/wiki/images/windows.png

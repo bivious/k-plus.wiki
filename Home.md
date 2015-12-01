@@ -26,8 +26,11 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 |  [![img-how-to][img-how-to]][howto0]  |     [![img-how-to][img-how-to]][howto1]     | [![img-how-to][img-how-to]][howto2] |    [![img-how-to][img-how-to]][howto3]   |
 |  :---------------------------------:  |  :---------------------------------------:  |  :-------------------------------:  |  :------------------------------------:  |
 | **[Submitting a bug report][howto0]** |      **[Organizing aliases][howto1]**       |  **[Keyboard shortcuts][howto2]**   | **[Porting scripts to KVIrc 4][howto3]** |
-|  [![img-how-to][img-how-to]][howto4]  |     [![img-how-to][img-how-to]][howto5]     | [![img-how-to][img-how-to]]         | [![img-how-to][img-how-to]]              |
-| **[Updating Translations][howto4]**   | **[Grabbing a useful stacktrace][howto5]**  |                                     |                                          |
+|  [![img-how-to][img-how-to]][howto4]  |     [![img-how-to][img-how-to]][howto5]     |                                     |                                          |
+| **[Updating translations][howto4]**   | **[Grabbing a useful stacktrace][howto5]**  |                                     |                                          |
+
+
+
 
 
 <!-- Below here are shortcuts to current Wiki pages, this is taken from _sidebar at this time -->
@@ -56,6 +59,7 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 <!-- Below here are shortcuts to images -->
 <!-- Usage: ![alt text][shortcut-name] -->
 
+[img-apple]: https://github.com/kvirc/KVIrc/wiki/images/apple.png
 [img-bug go]: https://github.com/kvirc/KVIrc/wiki/images/bug_go.png
 [img-bug notice]: https://github.com/kvirc/KVIrc/wiki/images/bug_notice.png
 [img-construction]: https://github.com/kvirc/KVIrc/wiki/images/construction.png
@@ -71,6 +75,7 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 [img-idea]: https://github.com/kvirc/KVIrc/wiki/images/idea.png
 [img-information]: https://github.com/kvirc/KVIrc/wiki/images/information.png
 [img-lrg-under construction]: https://github.com/kvirc/KVIrc/wiki/images/under-construction.jpg
+[img-nightly]: https://github.com/kvirc/KVIrc/wiki/images/nightly.png
 [img-pull-req]: https://github.com/kvirc/KVIrc/wiki/images/pull-req.png
 [img-support]: https://github.com/kvirc/KVIrc/wiki/images/support.png
 [img-team]: https://github.com/kvirc/KVIrc/wiki/images/team.png
@@ -78,10 +83,6 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 [img-wiki header]: https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png
 [img-windows]: https://github.com/kvirc/KVIrc/wiki/images/windows.png
 
-<!--
-[img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
-[img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
-[img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
-[img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
+<!-- spare link just copy and paste to add new image
 [img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
 -->
