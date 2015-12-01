@@ -23,11 +23,11 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 
 ### Guides
 
-| [![img-how-to][img-how-to]][howto0] | [![img-how-to][img-how-to]][howto1] | [![img-how-to][img-how-to]][howto2] | [![img-how-to][img-how-to]][howto3] |
-|  :-------------------------------:  |  :-------------------------------:  |  :-------------------------------:  |  :-------------------------------:  |
-|     **Submitting a bug report**     |       **Organizing aliases**        |       **Keyboard shortcuts**        |   **Porting scripts to KVIrc 4**    |
-| [![img-how-to][img-how-to]][howto4] | [![img-how-to][img-how-to]][howto5] | [![img-how-to][img-how-to]][howto6] | [![img-how-to][img-how-to]][howto7] |
-|     **Updating Translations**       |   **Grabbing a useful stacktrace**  |                                    |                                     |
+|  [![img-how-to][img-how-to]][howto0]  |     [![img-how-to][img-how-to]][howto1]     | [![img-how-to][img-how-to]][howto2] |    [![img-how-to][img-how-to]][howto3]   |
+|  :---------------------------------:  |  :---------------------------------------:  |  :-------------------------------:  |  :------------------------------------:  |
+| **[Submitting a bug report][howto0]** |      **[Organizing aliases][howto1]**       |  **[Keyboard shortcuts][howto2]**   | **[Porting scripts to KVIrc 4][howto3]** |
+|  [![img-how-to][img-how-to]][howto4]  |     [![img-how-to][img-how-to]][howto5]     | [![img-how-to][img-how-to]]         | [![img-how-to][img-how-to]]              |
+| **[Updating Translations][howto4]**   | **[Grabbing a useful stacktrace][howto5]**  |                                     |                                          |
 
 
 <!-- Below here are shortcuts to current Wiki pages, this is taken from _sidebar at this time -->
