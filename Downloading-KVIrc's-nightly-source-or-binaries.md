@@ -11,11 +11,11 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 
 | OS                          | Details                                                          | Cycle                       |
 | :-------------------------- | :--------------------------------------------------------------: | :-------------------------- |
-| ![img-windows][img-windows] | [kvirc.d00p.de](http://kvirc.d00p.de)                            | ![img-nightly][img-nightly] |
-| ![img-ubuntu][img-ubuntu]   | [KVIrc ppa](https://launchpad.net/~alex-p/+archive/ubuntu/kvirc) | ![img-nightly][img-nightly] |
-| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```        | ![img-nightly][img-nightly] |
-| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/stretch/ stretch main```      | ![img-nightly][img-nightly] |
-| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```              | ![img-nightly][img-nightly] |
+| ![img-windows][img-windows] | [kvirc.d00p.de](http://kvirc.d00p.de)                            | Nightly |
+| ![img-ubuntu][img-ubuntu]   | [KVIrc ppa](https://launchpad.net/~alex-p/+archive/ubuntu/kvirc) | Nightly |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```        | Nightly |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/stretch/ stretch main```      | Nightly |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```              | Nightly |
 
 ###### Ubuntu instructions
 :mans_shoe: Add the ppa to your system update and install.
