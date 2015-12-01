@@ -11,7 +11,7 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 # **This Wiki is**
 
 <p align="center">
-  <img src="https://github.com/kvirc/KVIrc/wiki/images/under-construction.jpg?raw=true" alt="Under construction, what you see does not represent the finished work."/>
+  <img src="https://github.com/kvirc/KVIrc/wiki/images/under-construction.png?raw=true" alt="Under construction, what you see does not represent the finished work."/>
 </p>
 
 ### Main
