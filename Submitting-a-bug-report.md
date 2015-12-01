@@ -6,11 +6,11 @@ Below find outlined some requirements for submitting bug reports.
 :information_source: Ticket validity is enforced at our own discretion on a case by case basis.
 
 ### Information required when making a bug-report via [Github issues](https://github.com/kvirc/KVIrc/issues).
-We need basic information in order for us to efficiently provide you with the necessary support you require and even find a solution for your issue. So help us to help you. :)
+We need basic information in order for us to efficiently provide you with the necessary support you require and even find a solution for your issue. So help us to help you. :smile:
 
 1. Enter a descriptive title for the bug-report i.e. something it describes the issue your facing.
 2. Try to describe your issue in a detailed manner and **list** the necessary steps to reproduce issue or crash.
-3. Type ```/about.config```on KVIrc and copy & paste the details from the *Executable Information* tab into your bug-report. 
+3. Type ```/about.config```on KVIrc and copy & paste the details from the *Executable Information* tab into your bug-report.
 
 Use this syntax to make the report readable:
 
@@ -43,9 +43,9 @@ Every bug reported will have to be confirmed or reproduced by other users in an 
 
 If your ticket matches one of these cases below, it will be closed immediately as **Invalid**
 
-* Duplicate report: the bug has already been reported in another ticket; if the ticket was already closed, ask to reopen it.
-* Old KVIrc version: the bug is reported against an outaded KVIrc version.
-* Bogus/without information: the ticket is as short as "I can't make it work" and offers no useful information
+:exclamation: Duplicate report: the bug has already been reported in another ticket; if the ticket was already closed, ask to reopen it.  
+:exclamation: Old KVIrc version: the bug is reported against an outdated KVIrc version.  
+:exclamation: Bogus/without information: the ticket is as short as "I can't make it work" and offers no useful information
 
 
 
