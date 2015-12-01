@@ -18,34 +18,35 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```              | ![img-nightly][img-nightly] |
 
 ###### Ubuntu instructions
-Add the ppa to your system update and install.
+:mans_shoe: Add the ppa to your system update and install.
 ```
 $ sudo add-apt-repository ppa:alex-p/kvirc
 $ apt-get update
 $ sudo apt-get install kvirc
 ```
-**Note:** Ubuntu ppas provide nightly builds for 14.04LTS, 15.05 and 15.10.
+>**Note:** Ubuntu ppas provide nightly builds for 14.04LTS, 15.05 and 15.10.  
   Other earlier or newer versions requires manual compilation for nightly source at this time.
 
 ###### Debian instructions:
+:mans_shoe: Edit your ```/etc/apt/sources.list```
 ```bash
 $ sudo nano /etc/apt/sources.list
 ```
-* Add the link above for your current release e.g.  
+:mans_shoe: Add the link above for your current release e.g.  
 ```bash
 deb http://notesalexp.org/kvirc/codename/ codename main
 ```
-* Save and close sources.list and run the following commands:
+:mans_shoe: Save and close sources.list and run the following commands:
 ```bash
 $ wget -O - http://notesalexp.org/kvirc/alexp_key.asc | apt-key add -
 $ apt-get update
 $ sudo apt-get install kvirc
 ```
-#### Notes
+>**Notes and information**
 
 If your preferred OS is not listed above please refer to the [Linux INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL.txt) or [OS X INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL-MacOS.txt) files for compilations instructions.
 
-If you are familiar with source code packaging and providing / maintaining repositories for your preferred distro, you can instead help us extend the availability list above.
+Alternatively if you are familiar with source code packaging and providing / maintaining repositories for your preferred distro(s), you could instead help us extend the availability list above.
 
 Chat to us in IRC [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) on freenode.net
 
