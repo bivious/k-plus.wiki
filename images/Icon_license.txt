@@ -10,3 +10,7 @@ Many icons in this KVIrc set have been modified to suit the program/other functi
 Quite a considerable portion of these icons were created in the same style and did not exist in the set and are exclusive to KVIrc.
 
 To keep things simple this KVIrc set license is same as original http://creativecommons.org/licenses/by/3.0/us/
+
+Any other images are copyright of un1versal © 2012 - 2015
+Usage outside the KVIrc project is restricted, especially to wodim.
+Any modification are also restricted especially to wodim.

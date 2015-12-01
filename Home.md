@@ -74,7 +74,7 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 [img-how-to]: https://github.com/kvirc/KVIrc/wiki/images/how-to.png
 [img-idea]: https://github.com/kvirc/KVIrc/wiki/images/idea.png
 [img-information]: https://github.com/kvirc/KVIrc/wiki/images/information.png
-[img-lrg-under construction]: https://github.com/kvirc/KVIrc/wiki/images/under-construction.jpg
+[img-lrg-under construction]: https://github.com/kvirc/KVIrc/wiki/images/under-construction.png
 [img-nightly]: https://github.com/kvirc/KVIrc/wiki/images/nightly.png
 [img-pull-req]: https://github.com/kvirc/KVIrc/wiki/images/pull-req.png
 [img-support]: https://github.com/kvirc/KVIrc/wiki/images/support.png
