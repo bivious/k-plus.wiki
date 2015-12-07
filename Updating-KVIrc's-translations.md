@@ -21,10 +21,7 @@ Sometimes (e.g. every X weeks, a month before a release, or anytime) a developer
  * Pull the updated translations from transifex using ```tx pull -a -f```
  * Commit the updated ```*.pot``` and ```*.po``` files and open a PR
 
-----
-  Note: typo and other fixes should take place only in the ```*.cpp``` or ```*.h``` files, and they will obviously break old
-  translations.  
-  Since KVIrc translations are handled in an external site (Transifex),
-  any modifications made to ```.po``` files will be overwritten the next time translations are synced from transifex.
 
-----
+  >Note: typo and other string fixes should take place only in the source ```*.cpp``` or ```*.h``` files, and they will obviously break old translations.  
+  Since KVIrc translations are handled in an external site (Transifex),
+  any modifications made to ```.po``` files will be overwritten the next time translations are synced from Transifex.
