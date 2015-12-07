@@ -1,3 +1,13 @@
+#### Translating KVIrc messages
+
+KVIrc is a text-based application: the interface strings need to be translated to as many languages as possible. You only need the knowledge of a non-English language: the translation scheme is gettext based and requires very little knowledge about coding.
+
+The KVIrc project is translated via [Transifex/KVIrc](https://www.transifex.com/kvirc/KVIrc/).
+
+Existing languages require are in dire need of active translators to help maintain current Git snapshots translations in preparation for next—possibly 5.x—release.
+
+We also welcome new translators for new languages, making KVIrc available your language is also important to attract new interest to the program.
+
 ### Source <—> Transifex Workflow
 
 Developers should be able to add and change tr("xxx") in ```*.cpp``` or ```*.h``` files without caring about translations.
