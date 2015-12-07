@@ -12,7 +12,7 @@ For more information read [Contributing code to KVIrc's-repository](https://gith
 #### Contributing scripts or addons
 
 If you are interested or would like to learn scripting but not so much program development, extending KVIrc to perform other functions can just as well be achieved via scripting.  
-KVIrc has a [open API](http://www.kvirc.net/api/index.html) and the only main limitation is your imagination.
+KVIrc has an [open API](http://www.kvirc.net/api/index.html) and the only main limitation is your imagination.
 
 Anything from full addons to simple aliases or actions can make for interesting additions to KVIrc.
 
@@ -54,7 +54,7 @@ The current website needs to be extended and regularly maintained.
 
 The project website source has moved to [kvirc-www](https://github.com/kvirc/kvirc-www) any updates there are propagated to http://www.kvirc.net/ within an hour or so of merging.
 
-Current website is looking dated so perhaps a fresh look and a avoiding content duplication and alleviate maintenance burden is in order, HTML5 was mentioned but no one has stepped forward, maybe you are interested in helping out here?
+Current website is looking dated so perhaps a fresh look, removal of content duplication, and alleviation of the maintenance burden is in order. HTML5 was mentioned but no one has stepped forward, maybe you are interested in helping out here?
 
 Current website requires knowledge of **PHP**, **XHTML**, **CSS** and some ideas :)
 
