@@ -23,13 +23,11 @@ Contributing documentation means: collecting FAQs and putting them in a readable
 
 A good way to get started is extending this Wiki or updating the documentation included with the source code.
 
-#### Translating KVIrc messages
-
 KVIrc is a text-based application: the interface strings need to be translated to as many languages as possible. You only need the knowledge of a non-English language: the translation scheme is gettext based and requires very little knowledge about coding.
 
-The project uses [Transifex/KVIrc](https://www.transifex.com/kvirc/KVIrc/) for this purpose. 
+We welcome new translators for new or existing languages, making KVIrc available your language is also important to attract new interest to the program.
 
-Existing languages require some are in dire need of active translators to help maintain current Git snapshots translations in preparation for next—possibly 5.X—release.
+For more information read [Updating KVIrc's translations](https://github.com/kvirc/KVIrc/wiki/Updating-KVIrc's-translations)
 
 #### Translating documentation
 
