@@ -7,6 +7,37 @@ Above the nicklist you can find a little green arrow, click on it and a menu wil
 
 The format used for the timestamps inside KVIrc is described in the [​Qt documentation](http://doc.qt.io/qt-5/qdatetime.html#fromString-2). Have a look there, especially if you're looking for the AM/PM format.
 
+### How do I suppress join, part and quit messages?
+Create the 3 files with the following contents and with repective names with extension ```.kvs ```
+Or press ```Ctrl+Shift+S``` to bring up scrip tester and type:
+
+To suppress join:
+```
+event(OnJoin,supressJoinMsg)
+{
+	halt;
+}
+```
+To suppress parts:
+```
+event(OnPart,supressPartMsg)
+{
+	halt;
+}
+```
+To suppress quits:
+```
+event(OnQuit,supressQuitMsg)
+{
+	halt;
+}
+```
+
+### How do I turn on split view?
+Select the icons circled in red from the toolbar below
+
+![Split View](https://cloud.githubusercontent.com/assets/3521959/12170740/a2f9095a-b53b-11e5-91eb-ed3597e4da92.png)
+
 ### I'm trying to execute a command (/me, /msg, /say, ...) but the text message gets truncated/I get a KVS error, why?
 
 The KVIrc command line can accept text in two formats: the scripting format (KVS language), and user-friendly format. When the command line is in KVS mode (default), some characters have a special meaning (e.g.: `/me test ;D` will get truncated at the semicolon, since it means "end of command line" in KVS). To avoid such problems, you can:
