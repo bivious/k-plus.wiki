@@ -11,25 +11,39 @@ The format used for the timestamps inside KVIrc is described in the [​Qt docum
 Create the 3 files with the following contents and with repective names with extension ```.kvs ```
 Or press ```Ctrl+Shift+S``` to bring up scrip tester and type:
 
-To suppress join:
+:mans_shoe: To suppress join:
 ```
 event(OnJoin,supressJoinMsg)
 {
-	halt;
+	halt
 }
 ```
-To suppress parts:
+:mans_shoe: To suppress parts:
 ```
 event(OnPart,supressPartMsg)
 {
-	halt;
+	halt
 }
 ```
-To suppress quits:
+:mans_shoe: To suppress quits:
 ```
 event(OnQuit,supressQuitMsg)
 {
-	halt;
+	halt
+}
+```
+
+:mans_shoe: To suppress moderator change messages
+
+```
+event(OnOp,suppressOnOpMsg)
+{
+    halt
+}
+
+event(OnDeOp,suppressOnDeOpMsg)
+{
+    halt
 }
 ```
 
