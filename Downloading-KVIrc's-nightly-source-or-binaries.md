@@ -1,3 +1,16 @@
+## Preface
+Current 4.2.0 is old and far too buggy, every other day we redirect users to this page manually.
+
+Our current Git builds are stable enough for general consumption, so you should consider our nightlies for the time being instead of the very old, buggy stable.
+
+None of the builds are ever going to be bug free, but while we polish up the next 5.x so it becomes the next stable, you can also help us [find those bugs and report them](https://github.com/kvirc/KVIrc/issues) and thus help us make a better quality release in future.
+
+We realize you're all probably frustrated (as are we) and rather have a stable release to play with and wonder why we dont push a stable out now. The answer is simple, this is **open source**, we **heavily depend** on peoples skills and **free time** and **goodwill** to help fix bugs and do general project related tasks **for  free** that help get the next stable on its way sooner.
+
+Please consider also [donating any of your skills / time and other expertise](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing) to help KVIrc project improve.
+
+Thank you and enjoy the latest builds we have available for you.
+
 ## Source downloads (Master)
 Via Git
 ```bash
