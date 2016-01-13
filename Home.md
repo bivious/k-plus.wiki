@@ -2,13 +2,11 @@
   <img src="https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png?raw=true" alt="The KVIrc Github Wiki"/>
 </p>
 
-### Welcome to the KVIrc Github Wiki
+### Welcome to the KVIrc GitHub Wiki
 
-This is the official Wiki for the development and bug-tracker hub for KVIrc and associated projects.
+This is the official Wiki for the development and bug-tracking hub for KVIrc and associated projects.
 
-From reporting bugs or proposing new features by opening a new issue to browsing or checking the Git commits history, and most importantly submitting your own code contributions via pull request is all a few clicks away.
-
-# **This Wiki is**
+From [reporting bugs][issues], [proposing new features][issues-new], browsing the [Git commits][commits] history, to most importantly [making your code contributions][getstuckin] via pull request and of course accessing the Wiki resources, is all a few clicks away.
 
 <p align="center">
   <img src="https://github.com/kvirc/KVIrc/wiki/images/under-construction.png?raw=true" alt="Under construction, what you see does not represent the finished work."/>
@@ -29,9 +27,7 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 |  [![img-how-to][img-how-to]][howto4]  |     [![img-how-to][img-how-to]][howto5]     |                                     |                                          |
 | **[Updating translations][howto4]**   | **[Grabbing a useful stacktrace][howto5]**  |                                     |                                          |
 
-
-
-
+<!-- ######################################################################################## -->
 
 <!-- Below here are shortcuts to current Wiki pages, this is taken from _sidebar at this time -->
 <!-- These are all invisible to the reader but essential to making all the markdown above work  -->
@@ -43,6 +39,11 @@ From reporting bugs or proposing new features by opening a new issue to browsing
 [getstuckin]: https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing
 [contribute]: https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository
 [downloads]: https://github.com/kvirc/KVIrc/wiki/Downloading-KVIrc's-nightly-source-or-binaries
+
+<!-- RANDOM LINKS  -->
+[issues]: https://github.com/kvirc/KVIrc/issues
+[issues-new]: https://github.com/kvirc/KVIrc/issues/new
+[commits]: https://github.com/kvirc/KVIrc/commits/master
 
 <!-- GUIDES  -->
 [howto0]: https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report
