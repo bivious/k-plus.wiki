@@ -1,5 +1,5 @@
 ## Preface
-Current release 4.2.0 is far old and too buggy, every other day we redirect users to this page manually.
+Current release 4.2.0 is far too old and buggy, every other day we redirect users to this page manually.
 
 Our current Git builds are stable enough for general consumption, so you should consider our nightlies for the time being instead of the very old, buggy stable.
 
