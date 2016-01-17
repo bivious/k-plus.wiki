@@ -55,7 +55,7 @@ $ wget -O - http://notesalexp.org/kvirc/alexp_key.asc | apt-key add -
 $ apt-get update
 $ sudo apt-get install kvirc
 ```
->**Notes and information**
+######**Compiling: notes and information**
 
 If your preferred OS is not listed above please refer to the [Linux INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL.txt) or [OS X INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL-MacOS.txt) files for compilations instructions.
 
