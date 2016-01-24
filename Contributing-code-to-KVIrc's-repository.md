@@ -1,7 +1,7 @@
 ### Introduction
 
-[KVIrc](https://github.com/kvirc/KVIrc) and related projects ([KVIrc website](https://github.com/kvirc/kvirc-www), [KVIrc themes](https://github.com/kvirc/kvirc-themes) and [KVIrc scripts](https://github.com/kvirc/kvirc-scripts)) now all use Github for development, i.e. for *pull requests* and the review of such code.   
-Not familiar with Git? Start by looking at Github's [collaborating pages](https://help.github.com/categories/collaborating/).
+[KVIrc](https://github.com/kvirc/KVIrc) and related projects ([KVIrc website](https://github.com/kvirc/kvirc-www), [KVIrc themes](https://github.com/kvirc/kvirc-themes) and [KVIrc scripts](https://github.com/kvirc/kvirc-scripts)) now all use GitHub for development, i.e. for *pull requests* and the review of such code.   
+Not familiar with Git? Start by looking at GitHub's [collaborating pages](https://help.github.com/categories/collaborating/).
 
 The pull request process is important, especially code submission—the automatic **travis** build system—builds the pull requests and allows time to make any improvements or fix any issues before merging them to main tree. It also gives devs the opportunity to provide feedback and guidance were needed. 
 
@@ -41,7 +41,7 @@ If you cloned/forked a while ago, get the latest changes from upstream:
    $ git checkout master
    # Fetch upstream changes and rebase
    $ git pull --rebase upstream master
-   # Push those changes to Github
+   # Push those changes to GitHub
    $ git push -f
    ```
 
