@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png?raw=true" alt="The KVIrc Github Wiki"/>
+  <img src="https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png?raw=true" alt="The KVIrc GitHub Wiki"/>
 </p>
 
 ### Welcome to the KVIrc GitHub Wiki

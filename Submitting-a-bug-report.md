@@ -5,7 +5,7 @@ We have moved our development efforts to the new 4.3 branch based on Qt4/Qt5; KV
 Below find outlined some requirements for submitting bug reports.  
 :information_source: Ticket validity is enforced at our own discretion on a case by case basis.
 
-### Information required when making a bug-report via [Github issues](https://github.com/kvirc/KVIrc/issues).
+### Information required when making a bug-report via [GitHub issues](https://github.com/kvirc/KVIrc/issues).
 We need basic information in order for us to efficiently provide you with the necessary support you require and even find a solution for your issue. So help us to help you. :smile:
 
 1. Enter a descriptive title for the bug-report i.e. something it describes the issue your facing.
@@ -18,7 +18,7 @@ Use this syntax to make the report readable:
     Executable Information
     ```
 
-:bulb: Include any screenshot(s) (drag and drop to Github issue box) that help us visualize the issue you're facing.
+:bulb: Include any screenshot(s) (drag and drop to GitHub issue box) that help us visualize the issue you're facing.
 
 :warning: When reporting a crash, please attach a backtrace of the crash (if possible). This will speed up our work in solving the bug. If you don't know how to create a backtrace, read the following page: [Useful backtrace](https://github.com/kvirc/KVIrc/wiki/Useful-backtrace)
 
