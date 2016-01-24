@@ -1,6 +1,6 @@
 ## Preface
 
-We have moved our development efforts to the new 4.3 branch based on Qt4/Qt5; KVIrc 3.4.2 has been deprecated and is no longer officially supported.
+We have moved our development efforts to the new 5.x branch based on Qt4/Qt5; KVIrc 4.2.x has been deprecated and is no longer officially supported.
 
 Below find outlined some requirements for submitting bug reports.  
 :information_source: Ticket validity is enforced at our own discretion on a case by case basis.
