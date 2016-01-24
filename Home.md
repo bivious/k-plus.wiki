@@ -8,9 +8,11 @@ This is the official Wiki for the development and bug-tracking hub for KVIrc and
 
 From [reporting bugs][issues], [proposing new features][issues-new], browsing the [Git commits][commits] history, to most importantly [making your code contributions][getstuckin] via pull request and of course accessing the Wiki resources, is all a few clicks away.
 
+<!--
 <p align="center">
   <img src="https://github.com/kvirc/KVIrc/wiki/images/under-construction.png?raw=true" alt="Under construction, what you see does not represent the finished work."/>
 </p>
+-->
 
 ### Main
 
