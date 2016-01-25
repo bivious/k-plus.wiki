@@ -3,7 +3,7 @@
 We have moved our development efforts to the new 5.x branch based on Qt4/Qt5; KVIrc 4.2.x has been deprecated and is no longer officially supported.
 
 Below find outlined some requirements for submitting bug reports.  
-:information_source: [Ticket validity](https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report/_edit#ticket-validity) is enforced at our own discretion on a case by case basis.
+:information_source: [Ticket validity](https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report#ticket-validity) is enforced at our own discretion on a case by case basis.
 
 ### Information required when making a bug-report via [GitHub issues](https://github.com/kvirc/KVIrc/issues).
 
