@@ -3,22 +3,26 @@
 We have moved our development efforts to the new 5.x branch based on Qt4/Qt5; KVIrc 4.2.x has been deprecated and is no longer officially supported.
 
 Below find outlined some requirements for submitting bug reports.  
-:information_source: Ticket validity is enforced at our own discretion on a case by case basis.
+:information_source: [Ticket validity](https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report/_edit#ticket-validity) is enforced at our own discretion on a case by case basis.
 
 ### Information required when making a bug-report via [GitHub issues](https://github.com/kvirc/KVIrc/issues).
-We need basic information in order for us to efficiently provide you with the necessary support you require and even find a solution for your issue. So help us to help you. :smile:
+
+We need minimum essential information, in order to efficiently provide you the best support possible and find a solution for your issue. So help us to help you. :smile:
+
+:warning: Bug reports that dont satisfy the minimum requirements will be initially tagged as ![incomplete](https://cloud.githubusercontent.com/assets/3521959/12552000/a4705098-c366-11e5-9f71-1f676a00a28b.PNG).  
+  You will be asked to provide this information in order to tag and process your ticket properly.
 
 1. Enter a descriptive title for the bug-report i.e. something it describes the issue your facing.
 2. Try to describe your issue in a detailed manner and **list** the necessary steps to reproduce issue or crash.
-3. Type ```/about.config```on KVIrc and copy & paste the details from the *Executable Information* tab into your bug-report.
+3. Type ```/about.config```on KVIrc and copy & paste the details from the *Executable Information* tab into your bug-report.  
+
+:bulb: Include any screenshot(s) (see [adding a screenshot to your issue](https://help.github.com/articles/file-attachments-on-issues-and-pull-requests/)) that help us visualize the issue you're facing.
 
 Use this syntax to make the report readable:
 
     ```
     Executable Information
     ```
-
-:bulb: Include any screenshot(s) (drag and drop to GitHub issue box) that help us visualize the issue you're facing.
 
 :warning: When reporting a crash, please attach a backtrace of the crash (if possible). This will speed up our work in solving the bug. If you don't know how to create a backtrace, read the following page: [Useful backtrace](https://github.com/kvirc/KVIrc/wiki/Useful-backtrace)
 
@@ -41,11 +45,11 @@ Again the best you can do is provide as much info as possible, but tell us the f
 
 Every bug reported will have to be confirmed or reproduced by other users in an initial period (usually 3/4 weeks). If a ticket is not reproducible by nobody after that time, it will be closed as "works for me".
 
-If your ticket matches one of these cases below, it will be closed immediately as **Invalid**
+:warning: If your ticket matches one of these cases below, it will be closed immediately as ![invalid](https://cloud.githubusercontent.com/assets/3521959/12552132/b1d3c84a-c367-11e5-972a-0abb5d77e6b4.png)
 
 :exclamation: Duplicate report: the bug has already been reported in another ticket; if the ticket was already closed, ask to reopen it.  
 :exclamation: Old KVIrc version: the bug is reported against an outdated KVIrc version.  
-:exclamation: Bogus/without information: the ticket is as short as "I can't make it work" and offers no useful information
+:exclamation: Bogus/without information: the ticket is as short as "I can't make it work" and offers no useful information.
 
 
 
