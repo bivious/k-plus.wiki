@@ -14,7 +14,7 @@ We need minimum essential information, in order to efficiently provide you the b
 
 1. Enter a descriptive title for the bug-report i.e. something it describes the issue your facing.
 2. Try to describe your issue in a detailed manner and **list** the necessary steps to reproduce issue or crash.
-3. Type ```/about.config```on KVIrc and copy & paste the details from the *Executable Information* tab into your bug-report.  
+3. Type `/about.kvirc`on KVIrc and copy & paste the details from the *Executable Information* tab into your bug-report.  
 
 :bulb: Include any screenshot(s) (see [adding a screenshot to your issue](https://help.github.com/articles/file-attachments-on-issues-and-pull-requests/)) that help us visualize the issue you're facing.
 
@@ -36,7 +36,7 @@ Again the best you can do is provide as much info as possible, but tell us the f
 
 1. Describe your issue in some detail.
 2. Provide operative system Information e.g. Windows XP,7,8 etc. or Linux Ubuntu, Mandriva, Debian etc. or OS X Lion, Yosemite, etc.
-3. Type ```/say /$version``` followed by *Enter*.
+3. Type `/say /$version` followed by *Enter*.
 4. Be patient; wait for a reply from on of our friendly community members or a KVIrc Development Team person.
 
 ### Ticket validity
