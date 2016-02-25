@@ -1,9 +1,10 @@
 ### Introduction
 
-[KVIrc](https://github.com/kvirc/KVIrc) and related projects ([KVIrc website](https://github.com/kvirc/kvirc-www), [KVIrc themes](https://github.com/kvirc/kvirc-themes) and [KVIrc scripts](https://github.com/kvirc/kvirc-scripts)) now all use GitHub for development, i.e. for *pull requests* and the review of such code.   
+[KVIrc](https://github.com/kvirc/KVIrc) and related projects ([KVIrc website](https://github.com/kvirc/kvirc-www), [KVIrc themes](https://github.com/kvirc/kvirc-themes) and [KVIrc scripts](https://github.com/kvirc/kvirc-scripts)) now all use GitHub for development, i.e. for source maintenance, *pull requests* and the review of such code.   
 Not familiar with Git? Start by looking at GitHub's [collaborating pages](https://help.github.com/categories/collaborating/).
 
-The pull request process is important, especially code submission—the automatic **travis** build system—builds the pull requests and allows time to make any improvements or fix any issues before merging them to main tree. It also gives devs the opportunity to provide feedback and guidance were needed. 
+The *pull request* process is important, especially the code submission part, KVIrc uses the automatic **travis** build system to compile the *pull request* and allows the person(s) involved the time to make any improvements or fix any issues arising before the **pr** is merged into the main source tree. 
+It also allows any interested **KVIrc development Team** members the opportunity to provide feedback and guidance were needed.
 
 ###### General guidelines for creating pull requests:
 
