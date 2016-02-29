@@ -16,6 +16,7 @@ Sometimes (e.g. every X weeks, a month before a release, or anytime) a developer
 
  * Create a new temporary branch named e.g. "translations"
  * Run ```make messages-extract``` to extract the .pot files from the source code
+ * Run ```make messages-tidy``` to clean out the absolute file paths contained in the .pot files
  * Push the pot files containing English strings to transifex using ```tx push -s``` (more info http://docs.transifex.com/client/, config: https://github.com/kvirc/KVIrc/blob/master/.tx/config)
  * Ideally, let translators do their work;
  * Pull the updated translations from transifex using ```tx pull -a -f```
