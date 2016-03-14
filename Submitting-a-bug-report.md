@@ -11,10 +11,12 @@ We need minimum essential information, in order to efficiently provide you the b
 
 :warning: Bug reports that dont satisfy the minimum requirements will be initially tagged as ![incomplete](https://cloud.githubusercontent.com/assets/3521959/12552000/a4705098-c366-11e5-9f71-1f676a00a28b.PNG).  
   You will be asked to provide this information in order to tag and process your ticket properly.
+We should not have to chase users for providing essential information that may help find the issue easily, its a waste of time.
 
 1. Enter a descriptive title for the bug-report i.e. something it describes the issue your facing.
 2. Try to describe your issue in a detailed manner and **list** the necessary steps to reproduce issue or crash.
 3. Type `/about.kvirc`on KVIrc and copy & paste the details from the *Executable Information* tab into your bug-report.  
+4. Enter any OS informating that the *Executable Information* tab doesnt contain, e.g. KDE, Gentoo, Linux Mint etc.
 
 :bulb: Include any screenshot(s) (see [adding a screenshot to your issue](https://help.github.com/articles/file-attachments-on-issues-and-pull-requests/)) that help us visualize the issue you're facing.
 
