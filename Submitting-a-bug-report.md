@@ -16,7 +16,7 @@ We should not have to chase users for providing essential information that may h
 1. Enter a descriptive title for the bug-report i.e. something it describes the issue your facing.
 2. Try to describe your issue in a detailed manner and **list** the necessary steps to reproduce issue or crash.
 3. Type `/about.kvirc`on KVIrc and copy & paste the details from the *Executable Information* tab into your bug-report.  
-4. Enter any OS informating that the *Executable Information* tab doesnt contain, e.g. KDE, Gentoo, Linux Mint etc.
+4. Also Enter any OS information the "Executable Information" tab doesn't contain, e.g. KDE, Gentoo, Linux Mint, etc.
 
 :bulb: Include any screenshot(s) (see [adding a screenshot to your issue](https://help.github.com/articles/file-attachments-on-issues-and-pull-requests/)) that help us visualize the issue you're facing.
 
