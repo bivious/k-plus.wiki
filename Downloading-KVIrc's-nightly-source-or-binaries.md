@@ -65,7 +65,7 @@ Chat to us in IRC [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels
 
 ##### Special thanks to:
 d00p and Alex P. for providing the facilities to help spreading KVIrc to the masses.  
-Also a ongoing thank you to all that contribute to make KVIrc better.
+Also an ongoing thank you to all that contribute to make KVIrc better.
 
 
 <!-- These are all invisible to the reader but essential to making all the markdown above work  -->
