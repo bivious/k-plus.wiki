@@ -28,7 +28,7 @@ It also allows any interested **KVIrc development Team** members the opportunity
 Clone your fork of your chosen project repo you did above into the current directory in terminal.
    ```bash
    # the example below uses the main repo, please adapt it to match the repo you have forked.
-   $ git clone git@github.com:<your GitHub username>/xbmc.git my-kvirc
+   $ git clone git@github.com:<your GitHub username>/KVIrc.git my-kvirc
    # Navigate to the newly cloned directory
    $ cd my-kvirc 
    # Assign the original repo to a remote called e.g. "upstream"
