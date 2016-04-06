@@ -1,29 +1,28 @@
-The KVIrc project is open to contributions in many ways. You can get involved in different tasks that require various degrees of development skill (from "almost none" to "guru").
+The KVIrc project is open to contributions in many ways. You can get involved in different tasks that require various degrees of development skill (from *almost none* to *guru*).
 
 #### Contributing code
 
 The main task is obviously code writing. The development of the KVIrc core and external modules requires a reasonable knowledge of **C++**.
 
-The KVIrc GUI uses the Qt library (and eventually KDE) thus some knowledge of these libraries might be needed too. There are many areas of interest in the source tree: networking, cryptography, data compression, language parsers...
+The KVIrc GUI uses the Qt library (and if defined KDE) thus some knowledge of these libraries might be needed too. There are many areas of interest in the source tree: networking, cryptography, data compression, language parsers, etc.
 Every level of contribution is precious: from two-line patches to core feature implementation and maintenance.
 
 For more information read [Contributing code to KVIrc's-repository](https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository)
 
 #### Contributing scripts or addons
 
-If you are interested or would like to learn scripting but not so much program development, extending KVIrc to perform other functions can just as well be achieved via scripting.  
+If you are interested or would like to learn scripting but not so much program development, extending KVIrc to perform other functions can just as well be achieved via the powerful scripting support built in.  
 KVIrc has an [open API](http://www.kvirc.net/api/index.html) and the only main limitation is your imagination.
 
 Anything from full addons to simple aliases or actions can make for interesting additions to KVIrc.
 
-Have a look at the KVirc's script repo [here](https://github.com/kvirc/kvirc-scripts) and see if anything tickles your fancy there ;)
-
+Have a look at the KVIrc's script repo [here](https://github.com/kvirc/kvirc-scripts) and see if anything tickles your fancy there ;)
 
 #### Contributing themes / artwork
 
-The "V" in KVIrc stands for "Visual". graphics help the users in navigating the program interface and recognizing quickly the many functions the program provides. We need variations of icon themes, dialog images, splash-screens, logos or even a mascot character...
+The ***V*** in KVIrc stands for **Visual**. Graphics help the users in navigating the program interface and recognizing quickly the many functions the program provides. We need variations of complete icon themes sets, dialog images, release art screens, logos or maybe even a mascot character...
 
-Themes are also a way to make contributions in this area, you can do so by submitting your themes or by taking your favorite theme and making it compatible with KVIrc 4.3 via [pull request](https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository#general-guidelines-for-creating-pull-requests)
+KVIrc Themes are also a way to make contributions in this area, you can do so by submitting your themes or by taking your favorite theme and making it compatible with KVIrc 4.9 via [pull request](https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository#general-guidelines-for-creating-pull-requests)
 
 KVIrc's themes repository is located [here](https://github.com/kvirc/kvirc-themes)
 
@@ -31,13 +30,13 @@ KVIrc's themes repository is located [here](https://github.com/kvirc/kvirc-theme
 
 Documentation is as important as the program itself.
 Many KVIrc features are invisible to the average user just because they're not mentioned fully or in part in any publicly available document.
-Contributing documentation means: collecting FAQs and putting them in a readable and searchable form, writing documents about specific features, the API, writing tutorials, etc.
+Contributing or maintaining documentation means: collecting FAQs and putting them in a readable and searchable form, writing or correcting documents about specific features, the API, writing tutorials, etc.
 
-A good way to get started is extending this Wiki or updating the documentation included with the source code.
+A good way to get started is extending this Wiki or updating the documentation included with KVIrc's source code.
 
 #### Translating documentation
 
-The most basic parts of the documentation should be translated to non-English languages so that everyone can understand fully the "core" features of KVIrc.
+The most basic parts of the documentation should be translated to non-English languages so that everyone can understand fully the *core* features of KVIrc.
 This requires yet less coding knowledge than translating messages.
 
 #### Translating KVIrc messages
@@ -72,4 +71,4 @@ We need people that talk about KVIrc, write articles, descriptions, reviews or l
 #### Who to contact
 
 Once you decide that you want to contribute in some way you can mail your proposal to Pragma.
-Another place where you can announce your availability/proposal is the #KVIrc IRC channel on freenode or #KVIrc.net on Azzurra network..
+Another place where you can announce your availability/proposal is the #KVIrc IRC channel on freenode.
