@@ -4,7 +4,7 @@
 Not familiar with Git? Start by looking at GitHub's [collaborating pages](https://help.github.com/categories/collaborating/).
 
 The *pull request* process is important, especially the code submission part, KVIrc uses the automatic **travis** build system to compile the *pull request* and allows the person(s) involved the time to make any improvements or fix any issues arising before the **pr** is merged into the main source tree. 
-It also allows any interested **KVIrc development Team** members the opportunity to provide feedback and guidance were needed.
+It also allows any interested **KVIrc development Team** members the opportunity to provide feedback and guidance where needed.
 
 ###### General guidelines for creating pull requests:
 
