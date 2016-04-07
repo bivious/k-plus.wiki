@@ -153,3 +153,17 @@ KeyRelease event, serial 37, synthetic NO, window 0x3800001,
 ```xmodmap -e "keycode 104 = Return"```
 
 The fix will last for the session only, you can use your preferred method to make this workaround survive reboots. Enjoy :+1: 
+
+### After compiling from source, I get an error loading the libkvilib shared library when I try to run KVIrc.
+
+That's because when you compile from source, the KVIrc shared libraries are installed to `/usr/local/lib`, which by default is not checked by the system when a library is requested by a program. You have two options:
+
+1. Configure CMake so KVIrc is not installed to `/usr/local` but to `/usr`. This is not recommended because you'll mix software installed from the repositories of your distro with software you've compiled and installed by hand (KVIrc in this case). But if you still want to do it, you just have to edit the `CMAKE_INSTALL_PREFIX` variable, for example:
+
+        $ cmake -DCMAKE_INSTALL_PREFIX=/usr ..
+
+2. Configure your system so libraries are loaded from `/usr/local/lib` as well. To do so, add the path to the `/etc/ld.so.conf` file and then regenerate the cache:
+
+        $ sudo -i
+        # echo "/usr/local/lib" >> /etc/ld.so.conf
+        # ldconfig
