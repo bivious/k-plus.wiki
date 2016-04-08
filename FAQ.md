@@ -5,7 +5,7 @@ Above the nicklist you can find a little green arrow, click on it and a menu wil
 
 ### How can I change the format of my timestamps or add AM/PM?
 
-The format used for the timestamps inside KVIrc is described in the [​Qt documentation](http://doc.qt.io/qt-5/qdatetime.html#fromString-2). Have a look there, especially if you're looking for the AM/PM format.
+The format used for the timestamps inside KVIrc is described in the [​Qt documentation](https://doc.qt.io/qt-5/qdatetime.html#fromString-1). Have a look there, especially if you're looking for the AM/PM format.
 
 ### How do I suppress join, part and quit messages?
 Create the 3 files with the following contents and with repective names with extension ```.kvs ```
