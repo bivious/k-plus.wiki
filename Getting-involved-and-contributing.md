@@ -72,5 +72,5 @@ We need people that talk about KVIrc, write articles, descriptions, reviews or l
 
 Once you decide that you want to contribute in some way you can:
 * [Open an issue](https://github.com/kvirc/KVIrc/issues/new) describing your proposal to discuss your idea(s).
-* You can announce your availability/proposal in the [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) IRC channel on freenode.
+* Announce your availability/proposal in the [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) IRC channel on freenode.
 * Open a [pull request](https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository) which is probably the best way for more experienced developers.
