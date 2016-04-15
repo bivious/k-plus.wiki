@@ -25,7 +25,7 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 | OS                          | Details                                                          | Cycle                       |
 | :-------------------------- | :--------------------------------------------------------------: | :-------------------------- |
 | ![img-windows][img-windows] | [kvirc.d00p.de](http://kvirc.d00p.de)                            | Nightly |
-| ![img-ubuntu][img-ubuntu]   | [KVIrc ppa](https://launchpad.net/~alex-p/+archive/ubuntu/kvirc) | Nightly |
+| ![img-ubuntu][img-ubuntu]   | [KVIrc ppa](https://launchpad.net/~kvirc/+archive/ubuntu/kvirc) | Nightly |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```        | Nightly |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/stretch/ stretch main```      | Nightly |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```              | Nightly |
@@ -33,11 +33,11 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 ###### Ubuntu instructions
 :mans_shoe: Add the ppa to your system update and install.
 ```
-$ sudo add-apt-repository ppa:alex-p/kvirc
+$ sudo add-apt-repository ppa:kvirc/kvirc
 $ apt-get update
 $ sudo apt-get install kvirc
 ```
->**Note:** Ubuntu ppas provide nightly builds for 14.04LTS, 15.05 and 15.10.  
+>**Note:** ppa provides nightly builds for 14.04LTS, 15.10 and 16.04LTS for Ubuntu and variants.  
   Other earlier or newer versions requires manual compilation for nightly source at this time.
 
 ###### Debian instructions:
@@ -64,8 +64,8 @@ Alternatively if you are familiar with source code packaging and providing / mai
 Chat to us in IRC [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) on freenode.net
 
 ##### Special thanks to:
-d00p and Alex P. for providing the facilities to help spreading KVIrc to the masses.  
-Also an ongoing thank you to all that contribute to make KVIrc better.
+d00p and Alex P. for providing the facilities and skills to help spread KVIrc to the masses.  
+Also an ongoing warm thank you to all that contribute to make KVIrc better.
 
 
 <!-- These are all invisible to the reader but essential to making all the markdown above work  -->
