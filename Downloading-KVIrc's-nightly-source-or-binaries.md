@@ -23,13 +23,13 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 ## Pre-compiled nightly 32-bit or 64-bit binaries for: 
 
 | OS                          | Details                                                          | Cycle                       |
-| :-------------------------- | :--------------------------------------------------------------: | :-------------------------- |
-| ![img-windows][img-windows] | [kvirc.d00p.de](http://kvirc.d00p.de)                            | Nightly |
-| ![img-apple][img-apple]     | [kvirc.staticfox.net](https://kvirc.staticfox.net)               | Nightly |
-| ![img-ubuntu][img-ubuntu]   | [KVIrc ppa](https://launchpad.net/~kvirc/+archive/ubuntu/kvirc)  | Nightly |
-| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```        | Nightly |
-| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/stretch/ stretch main```      | Nightly |
-| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```              | Nightly |
+| :-------------------------- | :----------------------------------------------------------------------: | :------ |
+| ![img-windows][img-windows] | [kvirc.d00p.de](http://kvirc.d00p.de)                                    | Nightly |
+| ![img-apple][img-apple]     | [kvirc.staticfox.net](https://kvirc.staticfox.net)                       | Nightly |
+| ![img-ubuntu][img-ubuntu]   | [KVIrc Official ppa](https://launchpad.net/~kvirc/+archive/ubuntu/kvirc) | Nightly |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```                | Nightly |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/stretch/ stretch main```              | Nightly |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```                      | Nightly |
 
 ###### Ubuntu instructions
 :mans_shoe: Add the ppa to your system update and install.
