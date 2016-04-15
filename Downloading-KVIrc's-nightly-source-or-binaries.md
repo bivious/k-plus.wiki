@@ -65,7 +65,7 @@ Alternatively if you are familiar with source code packaging and providing / mai
 Chat to us in IRC [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) on freenode.net
 
 ##### Special thanks to:
-d00p and Alex P. for providing the facilities and skills to help spread KVIrc to the masses.  
+d00p, AlexanderP and staticfox for providing the facilities and skills to help spread KVIrc to the masses.  
 Also an ongoing warm thank you to all that contribute to make KVIrc better.
 
 
