@@ -25,7 +25,7 @@ It also allows any interested **KVIrc development Team** members the opportunity
 
 ***
 
-Clone your fork of your chosen project repo you did above into the current directory in terminal.
+##### Clone your fork of your chosen project repo you did above into the current directory in terminal.
    ```bash
    # the example below uses the main repo, please adapt it to match the repo you have forked.
    $ git clone git@github.com:<your GitHub username>/KVIrc.git my-kvirc
@@ -35,7 +35,7 @@ Clone your fork of your chosen project repo you did above into the current direc
    $ git remote add upstream https://github.com/kvirc/KVIrc.git
    ```
 
-If you cloned/forked a while ago, get the latest changes from upstream:
+##### If you cloned/forked a while ago, get the latest changes from upstream:
 
    ```bash
    # Make sure you are on your 'master' branch
@@ -46,25 +46,25 @@ If you cloned/forked a while ago, get the latest changes from upstream:
    $ git push -f
    ```
 
-Create a new topic branch to contain your feature, change, or fix:
+##### Create a new topic branch to contain your feature, change, or fix:
 
    ```bash
    $ git checkout -b <topic-branch-name>
    ```
 
-Commit your changes in logical chunks, or your *pull request* is unlikely to be merged into the main project.  
+##### Commit your changes in logical chunks, or your *pull request* is unlikely to be merged into the main project.  
    Use Git's [interactive rebase](https://help.github.com/articles/interactive-rebase)
    feature to tidy up your commits before making them public.
 
-Push your topic branch up to your fork:
+##### Push your topic branch up to your fork:
 
    ```bash
    $ git push origin <topic-branch-name>
    ```
-Open a [pull request](https://help.github.com/articles/using-pull-requests) with a 
+##### Open a [pull request](https://help.github.com/articles/using-pull-requests) with a 
    clear title and description.
 
-If your revise your [pull request](https://help.github.com/articles/using-pull-requests) or 
+##### If your revise your [pull request](https://help.github.com/articles/using-pull-requests) or 
    need to keep it synced/rebased with upstream do:
  
    ```bash
