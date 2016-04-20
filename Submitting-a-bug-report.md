@@ -7,7 +7,8 @@ Below find outlined some requirements for submitting bug reports.
 
 ### Information required when making a bug-report via [GitHub issues](https://github.com/kvirc/KVIrc/issues).
 
-We need minimum essential information, in order to efficiently provide you the best support possible and find a solution for your issue. So help us to help you. :smile:
+We now provide a default issue template (you should see it when creating an issue), this should make the process of submitting  a bug report along with the required information much easier for you.  
+This contains essential information in order to help us efficiently provide to you the best support possible and find a solution for your issue. So help us to help you. :smile:
 
 :warning: Bug reports that dont satisfy the minimum requirements will be initially tagged as ![incomplete](https://cloud.githubusercontent.com/assets/3521959/12552000/a4705098-c366-11e5-9f71-1f676a00a28b.PNG).  
   You will be asked to provide this information in order to tag and process your ticket properly.
