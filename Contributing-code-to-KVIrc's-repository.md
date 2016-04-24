@@ -61,11 +61,9 @@ It also allows any interested **KVIrc development Team** members the opportunity
    ```bash
    $ git push origin <topic-branch-name>
    ```
-##### Open a [pull request](https://help.github.com/articles/using-pull-requests) with a 
-   clear title and description.
+##### Open a [pull request](https://help.github.com/articles/using-pull-requests) with a clear title and description.
 
-##### If your revise your [pull request](https://help.github.com/articles/using-pull-requests) or 
-   need to keep it synced/rebased with upstream do:
+##### If your revise your [pull request](https://help.github.com/articles/using-pull-requests) or need to keep it synced/rebased with upstream do:
  
    ```bash
    # Fetch upstream changes and rebase and push changes automatically updating the pull request.
