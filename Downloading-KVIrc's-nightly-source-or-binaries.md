@@ -1,15 +1,17 @@
 ## Preface
-Current release 4.2.0 is far too old and buggy, every other day we redirect users to this page manually.
+The current stable release 4.2.0 is now too old and buggy, every other day we redirect users to this page manually.
 
-Our current Git builds are stable enough for general consumption, so you should consider our nightlies for the time being instead of the very old, buggy stable.
+Our current Git builds are reliable enough for general everyday consumption, so why not consider our nightlies for the time being instead of the very old, buggy stable?
 
-None of the builds are ever going to be bug free, but while we polish up the next 5.x so it becomes the next stable, you can also help us [find those bugs and report them](https://github.com/kvirc/KVIrc/issues) and thus help us make a better quality release in future.
+None of the builds are ever going to be bug free, but while the next 5.x is still being worked on, you can also help us [find those bugs and report them](https://github.com/kvirc/KVIrc/issues) and so help us make a better quality release.
 
-We realize you're all probably somewhat frustrated (as are we) and rather have a *stable* release to play with and wonder why we dont *push* a stable out now. The answer is simple. KVIrc is a **open source** project, so it **heavily depends** on peoples **skills** and **free time** **interest** and **goodwill** to help fix bugs and do general project related tasks **for what is a free job**, which together helps us get the next stable on its way sooner.
+We realize some of you feel somewhat frustrated (as are we) and wonder why we dont *push* a stable release out now.  
+Part of answer is simple. KVIrc is a **open source** project, so it **depends** on [**peoples varied skills**](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing), **free time** **interest** and **goodwill** to help fix bugs add features and do general project related tasks **for what is a largely thankless & unpaid job**.  
+Together we can get the next release on its way sooner.  
 
-Please **also consider** [donating your skills / time and expertise](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing) to help KVIrc project improve.
+**Consider** also [donating your skills / time and expertise](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing) to help KVIrc project improve. 
 
-Thank you and enjoy the latest source code and binary builds we have available for you.
+Thank you for reading and enjoy the latest source code and binary builds we have available for you below.
 
 ## Source downloads (Master)
 Via Git
