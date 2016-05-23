@@ -171,21 +171,36 @@ That's because when you compile from source, the KVIrc shared libraries are inst
 ### Upgrading to latest nightly has broken my settings, whats going on?
 
 Its always a good thing to make and use backups, especially between major versions of any software.
-Upgrading to development version always carries some risk, whether the causes are intentional or not.
+Upgrading to a development version always carries some risk.
 
-KVIrc's source has undergone changes (some more controversial) that made some things incompatible with 4.2.0 and earlier development nightlies and others that may interfere with current settings.
+KVIrc's source is constantly evolving and some of these changes made some things incompatible with 4.2.0 and much earlier development nightlies, that may interfere with your current settings.
 
-Some of these changes are less obvious and intrusive but some of these changes may affect your settings are probably most noticeable.
+While some are less obvious and intrusive, other changes may affect your settings and are probably most noticeable. In local tests in Windows/Ubuntu derivatives, have shown that rechecking the setting and or fixing the theme colors is enough to correct the glitches. New users shouldnt be affected by these issues.
 
-Things to try are: 
+>Known Issues with settings prior to this is https://github.com/kvirc/KVIrc/issues/1744 and others reported on issue tracker.
 
-* Backup your current configuration and restore your login information. Where everything should be back to normal, with exception of bugs.
+**Things that you may notice:**
 
-* Make external themes compatible with current development versions.
+* Theme colors in some areas being suddenly reset after an upgrade.
+* Some settings (general, themes) being flipped on/off
 
-Themes have been incompatible for some months now, the internal themes, however have been kept up-to-date and compatible with all changes and should work.
+>Note: settings not doing what they are meant or not being saved (most of these) have been reported prior to the changes that have caused these issues..
+
+**Quick things to try are:**
+
+* If re-applying theme doesnt cure it, reconfigure the theme colors and re-save/re-apply theme.
+
+* recheck or uncheck any settings you may notice are now off or on.
+
+(In conjunction with the above, restart KVIrc as it only writes settings to file at shutdown)
+
+* Make external themes **compatible** with current development versions.
+
+>**Existing themes** in general have been incompatible for some months now (mostly icons changes and settings being renamed), the internal themes however have been kept up-to-date and compatible with current changes and should work out-of-the-box.
 The best thing to do where custom themes are concerned in make them compatible with current development versions when nothing else should change till next release.
 
-Usermade scripts should not be affected by these changes, with exclusion of any per-existing or new bugs.
+**Scripts Internal or user made**
 
-Our internal popups and aliases have also had received updates that dont cause breakages but due to way that unless you restore your current scripts you will not enjoy the new additions and changes.
+**User made scripts/aliases/popups** should not be affected by these glitches, with exclusion of any pre-existing bugs or something new and unreported..
+
+**Internal popups and aliases** have received updates, these dont cause glitches, however due to way KVIrc works currently, unless you **reset/restore** your current scripts you will not enjoy the new additions and changes made here.
