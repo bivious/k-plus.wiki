@@ -170,6 +170,22 @@ That's because when you compile from source, the KVIrc shared libraries are inst
 
 ### Upgrading to latest nightly has broken my settings, whats going on?
 
-KVIrc source has undergone changes that made some things incompatible with 4.2.0 and earlier development nightlies.
+Its always a good thing to make and use backups, especially between major versions of any software.
+Upgrading to development version always carries some risk, whether the causes are intentional or not.
 
-The best thing to do is backup your current configuration and restore only your login information if you are severely affected by this. Where everything should be back to normal, with exception of bug not caused by this.
+KVIrc's source has undergone changes (some more controversial) that made some things incompatible with 4.2.0 and earlier development nightlies and others that may interfere with current settings.
+
+Some of these changes are less obvious and intrusive but some of these changes may affect your settings are probably most noticeable.
+
+Things to try are: 
+
+* Backup your current configuration and restore your login information. Where everything should be back to normal, with exception of bugs.
+
+* Make external themes compatible with current development versions.
+
+Themes have been incompatible for some months now, the internal themes, however have been kept up-to-date and compatible with all changes and should work.
+The best thing to do where custom themes are concerned in make them compatible with current development versions when nothing else should change till next release.
+
+Usermade scripts should not be affected by these changes, with exclusion of any per-existing or new bugs.
+
+Our internal popups and aliases have also had received updates that dont cause breakages but due to way that unless you restore your current scripts you will not enjoy the new additions and changes.
