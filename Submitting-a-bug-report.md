@@ -46,9 +46,9 @@ Again the best you can do is provide as much info as possible, but tell us the f
 
 :flags: Foreign languages: we accept tickets in English only.
 
-Every bug reported will have to be confirmed or reproduced by other users in an initial period (usually 3/4 weeks). If a ticket is not reproducible by nobody after that time, it will be closed as "works for me".
+Every bug reported will have to be confirmed or reproduced by other users in an initial period (usually 3/4 weeks). If a ticket is not reproducible by nobody after that time, it will be closed as ![worksforme](https://cloud.githubusercontent.com/assets/3521959/15867553/c8d07d6c-2cdb-11e6-89bb-65b5b3f54bc8.PNG).
 
-:warning: If your ticket matches one of these cases below, it will be closed immediately as ![invalid](https://cloud.githubusercontent.com/assets/3521959/12552132/b1d3c84a-c367-11e5-972a-0abb5d77e6b4.png)
+:warning: If your ticket matches one of these cases below, it will be labeled immediately as ![invalid](https://cloud.githubusercontent.com/assets/3521959/12552132/b1d3c84a-c367-11e5-972a-0abb5d77e6b4.png), in some cases even closed.
 
 :exclamation: Duplicate report: the bug has already been reported in another ticket; if the ticket was already closed, ask to reopen it.  
 :exclamation: Old KVIrc version: the bug is reported against an outdated KVIrc version.  
