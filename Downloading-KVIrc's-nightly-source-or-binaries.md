@@ -6,7 +6,7 @@ Our current Git builds are reliable enough for general everyday consumption, so 
 None of the builds are ever going to be bug free, but while the next 5.x is still being worked on, you can also help us [find those bugs and report them](https://github.com/kvirc/KVIrc/issues) and so help us make a better quality release.
 
 We realize some of you feel somewhat frustrated (as are we) and wonder why we dont *push* a stable release out now.  
-Part of answer is simple. KVIrc is a **open source** project, so it **depends** on [**peoples varied skills**](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing), **free time** **interest** and **goodwill** to help fix bugs add features and do general project related tasks **for what is a largely thankless & unpaid job**.  
+Part of answer is simple. KVIrc is an **open source** project, so it **depends** on [**peoples varied skills**](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing), **free time** **interest** and **goodwill** to help fix bugs add features and do general project related tasks **for what is a largely thankless & unpaid job**.  
 Together we can get the next release on its way sooner.  
 
 **Consider** also [donating your skills / time and expertise](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing) to help KVIrc project improve. 
@@ -64,7 +64,7 @@ If your preferred OS is not listed above please refer to the [Linux INSTALL](htt
 
 Alternatively if you are familiar with source code packaging and providing / maintaining repositories for your preferred distro(s), you could instead help us extend the availability list above.
 
-Chat to us in IRC [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) on freenode.net
+Chat with us in IRC [#KVIrc](https://webchat.freenode.net?nick=kvirc-user&channels=%23kvirc&prompt=1&uio=OT10cnVlde) on freenode.net
 
 ##### Special thanks to:
 d00p, AlexanderP and staticfox for providing the facilities and skills to help spread KVIrc to the masses.  
