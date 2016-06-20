@@ -85,6 +85,7 @@ From [reporting bugs][issues], [proposing new features][issues-new], browsing th
 [img-ubuntu]: https://github.com/kvirc/KVIrc/wiki/images/ubuntu.png
 [img-wiki header]: https://github.com/kvirc/KVIrc/wiki/images/kvirc-wiki.png
 [img-windows]: https://github.com/kvirc/KVIrc/wiki/images/windows.png
+[img-kmidnight]: https://github.com/kvirc/KVIrc/wiki/images/KVIrc-midnight.png
 
 <!-- spare link just copy and paste to add new image
 [img]: https://github.com/kvirc/KVIrc/wiki/images/name.png
