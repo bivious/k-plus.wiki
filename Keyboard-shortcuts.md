@@ -27,7 +27,7 @@ A list of these can be found at SystemSettings->Keyboard and mouse->Global keybo
 |Ctrl+B|Insert Bold control character|
 |Ctrl+C|Copy to clipboard|
 |Ctrl+F|Open "Find Text" dialog|
-|Ctrl+I|Open "Insert icon" dialog|
+|Ctrl+I|Insert Italic control character (< 4.9.2)|
 |Ctrl+J|Open "Join Channels" dialog|
 |Ctrl+K|Open "Insert Color" dialog|
 |Ctrl+L|Scroll to the last read line|
@@ -60,9 +60,10 @@ A list of these can be found at SystemSettings->Keyboard and mouse->Global keybo
 |Ctrl+Shift+R|Open Raw events editor|
 |Ctrl+Shift+S|Open Script tester|
 |Ctrl+Shift+T|Open "Theme Options" dialog|
-|Ctrl+Shift+U|Open "Registered users" dialog|
 |Ctrl+Shift+X|Open "Execute Script" dialog|
 |Ctrl+Shift+Z|Redo last action|
+|Alt+E|Open "Insert icon" dialog (< 4.9.2)|
+|Alt+U|Open "Registered users" dialog (< 4.9.2)|
 
 ## Window handling related keys
 
@@ -81,6 +82,7 @@ A list of these can be found at SystemSettings->Keyboard and mouse->Global keybo
 |Ctrl+UpArrow|Maximizes current window|
 |Ctrl+DownArrow|Minimizes current window|
 |Ctrl+L|Scroll to the last read line|
+|Ctrl+T|Toggle between Tree Window List and Classic Window List views (< 4.9.2)|
 |Ctrl+W|Close current window|
 |Shift+(F1-F12)|Switch window|
 |PageUp|Scroll the output window up one page|
@@ -107,7 +109,7 @@ A list of these can be found at SystemSettings->Keyboard and mouse->Global keybo
 |Ctrl+Backspace|Delete last word|
 |Ctrl+B|Insert the 'bold' mIRC text control character|
 |Ctrl+C|Copy the selected text to clipboard|
-|Ctrl+I|Insert the 'icon' control code and pops up the icon list box|
+|Ctrl+I|Insert the 'Italic' mIRC text control character (< 4.9.2)|
 |Ctrl+K|Insert the 'color' mIRC text control character|
 |Ctrl+O|Insert the 'reset' mIRC text control character|
 |Ctrl+P|Insert the 'non-crypt' (plain text) KVIrc control character used to disable encryption of the current text line|
@@ -115,6 +117,7 @@ A list of these can be found at SystemSettings->Keyboard and mouse->Global keybo
 |Ctrl+U|Insert the 'underline' mIRC text control character|
 |Ctrl+V|Paste the clipboard contents (same as middle mouse click)|
 |Ctrl+X|Cut the selected text|
+|Ctrl+Y|Toggle the commandline's KVS/User-friendly mode|
 |Shift+Insert|Paste the clipboard contents (same as middle mouse click)|
 |Home|Move the cursors at the beginning|
 |End|Move the cursors at the end|
