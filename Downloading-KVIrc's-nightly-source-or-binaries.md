@@ -13,6 +13,8 @@ Together we can get the next release on its way sooner.
 
 Thank you for reading and enjoy the latest source code and binary builds we have available for you below.
 
+**NOTE** Please remember to backup your settings and configuration directory between installs!
+
 ## Source downloads (Master)
 Via Git
 ```bash
