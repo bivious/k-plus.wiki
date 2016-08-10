@@ -1,4 +1,27 @@
 # Frequently asked questions
+
+---
+**Table of Contents**
+
+* [How can I change the format of my timestamps or add AM/PM?](https://github.com/kvirc/KVIrc/wiki/FAQ#how-can-i-change-the-format-of-my-timestamps-or-add-ampm)
+* [How do I suppress join / part / quit messages?](https://github.com/kvirc/KVIrc/wiki/FAQ#how-do-i-suppress-join-part-and-quit-messages)
+* [How do I turn on split view?](https://github.com/kvirc/KVIrc/wiki/FAQ#how-do-i-turn-on-split-view)
+* [Why when I'm trying to execute a `/me` `/msg` `/say` command but message gets truncated and I get a KVS error?](https://github.com/kvirc/KVIrc/wiki/FAQ#im-trying-to-execute-a-command-me-msg-say--but-the-text-message-gets-truncatedi-get-a-kvs-error-why)
+* [How can I send messages starting with slash, without it being interpreted as a command?](https://github.com/kvirc/KVIrc/wiki/FAQ#how-can-i-send-a-message-starting-with-a--slash-without-it-being-interpreted-as-a-command)
+* [How can I connect to psyBNC without KVIrc hanging at password request?](https://github.com/kvirc/KVIrc/wiki/FAQ#how-can-i-connect-to-psybnc-the-connection-hangs-at-the-password-request)
+* [How can I configure KVIrc so I get sound notifications someone calls me in the channel Im on?](https://github.com/kvirc/KVIrc/wiki/FAQ#how-do-i-configure-the-client-so-it-makes-a-sound-if-someone-calls-me-in-a-channel-im-on)
+* [How do I completely disable avatars?](https://github.com/kvirc/KVIrc/wiki/FAQ#how-do-i-completely-disable-avatars)
+* [Clicking URL's doesnt work anymore after upgrading, What's up?](https://github.com/kvirc/KVIrc/wiki/FAQ#clicking-urls-doesnt-work-anymore-after-upgrading-whats-up)
+* [Why is it when I open my logs with a text editor, they have funny characters in and look weird?](https://github.com/kvirc/KVIrc/wiki/FAQ#i-opened-my-logs-with-a-text-editor-and-they-look-like-i-dont-even-know-what-they-look-like-whats-up)
+* [Why doesn't KVIrc's portable mode work under Windows?](https://github.com/kvirc/KVIrc/wiki/FAQ#kvircs-portable-mode-doesnt-work-under-windows-vista78-why)
+* [How can I backup my KVIrc settings?](https://github.com/kvirc/KVIrc/wiki/FAQ#how-can-i-backup-my-settings)
+* [How can I move the location of my KVIrc settings folder?](https://github.com/kvirc/KVIrc/wiki/FAQ#how-can-i-move-the-location-of-my-settings-folder)
+* [Why does the numbpad Enter key behave like spacebar under Linux?](https://github.com/kvirc/KVIrc/wiki/FAQ#why-does-numpad-enter-behave-like-spacebar-in-linux)
+* [Why is it after compiling from source I get an error loading the shared libkvilib when I run KVIrc?](https://github.com/kvirc/KVIrc/wiki/FAQ#after-compiling-from-source-i-get-an-error-loading-the-libkvilib-shared-library-when-i-try-to-run-kvirc)
+* [Upgrading to latest nightly has broken my settings, whats going on?](https://github.com/kvirc/KVIrc/wiki/FAQ#upgrading-to-latest-nightly-has-broken-my-settings-whats-going-on)
+
+---
+
 ### How can I change the format of my timestamps or add AM/PM?
 
 The format used for the timestamps inside KVIrc is described in the [​Qt documentation](https://doc.qt.io/qt-5/qdatetime.html#fromString-1). Have a look there, especially if you're looking for the AM/PM format.
