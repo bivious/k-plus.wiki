@@ -1,35 +1,46 @@
 # Frequently asked questions
-### How can I hide the join/part/quit messages?
-
-Above the nicklist you can find a little green arrow, click on it and a menu will appear there. The second icon from left is the ›split view‹—click on it and the channel window will be splitted into a text part and a part for the join/part/quit messages. You can resize the window to fit your likings.
-
 ### How can I change the format of my timestamps or add AM/PM?
 
 The format used for the timestamps inside KVIrc is described in the [​Qt documentation](https://doc.qt.io/qt-5/qdatetime.html#fromString-1). Have a look there, especially if you're looking for the AM/PM format.
 
 ### How do I suppress join, part and quit messages?
-Create the 3 files with the following contents and with repective names with extension ```.kvs ```
-Or press ```Ctrl+Shift+S``` to bring up scrip tester and type:
+
+>Note: Since KVIrc 4.9.2 commit [361b5a9](https://github.com/kvirc/KVIrc/commit/361b5a9e381f8095306a98ca762b4701e4fa22be) You have an **Option Controllers** menu to control CTCP and Supress Joins/Parts/Quits.
+
+Here are a couple of ways to trigger this Option Controller menu.
+
+:mans_shoe: 1) Via toolbar above Nicklist (1st icon in)
+
+![option-controller-a](https://cloud.githubusercontent.com/assets/3521959/17550073/213882e2-5eeb-11e6-8230-d4b8277b7a85.png)
+
+:mans_shoe: 2) Via right clicking over a channel, query or console context menu (e.g. over channel context menu)
+
+![option-controller-b](https://cloud.githubusercontent.com/assets/3521959/17550074/216067ee-5eeb-11e6-823f-59ff30ca5248.png)
+
+**If you are using an older version of KVIrc you can still use the previous method outlined below.**
+
+Create the 3 files with the following contents and with respective names with extension ```.kvs ```
+Or press ```Ctrl+Shift+S``` to bring up script tester and type:
 
 :mans_shoe: To suppress join:
 ```
-event(OnJoin,supressJoinMsg)
+event(OnJoin,supressJoinMsgs)
 {
-	halt
+	halt;
 }
 ```
 :mans_shoe: To suppress parts:
 ```
-event(OnPart,supressPartMsg)
+event(OnPart,supressPartMsgs)
 {
-	halt
+	halt;
 }
 ```
 :mans_shoe: To suppress quits:
 ```
-event(OnQuit,supressQuitMsg)
+event(OnQuit,supressQuitMsgs)
 {
-	halt
+	halt;
 }
 ```
 
@@ -46,9 +57,14 @@ event(OnDeOp,suppressOnDeOpMsg)
     halt
 }
 ```
+### How do I turn on split view?  
+>Hides the join/part/quit messages
 
-### How do I turn on split view?
-Select the icons circled in red from the toolbar below
+:mans_shoe: 1. Above the nicklist you can find an arrow facing right click it (see illustrations below.)
+
+![openmenu](https://cloud.githubusercontent.com/assets/3521959/17549065/8350ce08-5ee6-11e6-8e41-9ed6b4d6a0f3.png)
+
+:mans_shoe: 2) When toolbar has expanded select the icon circled in red from the toolbar.
 
 ![Split View](https://cloud.githubusercontent.com/assets/3521959/12170740/a2f9095a-b53b-11e5-91eb-ed3597e4da92.png)
 
