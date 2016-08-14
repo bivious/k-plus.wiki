@@ -3,7 +3,7 @@ The current stable release 4.2.0 is now too old and buggy, every other day we re
 
 Our current Git builds are reliable enough for general everyday consumption, so why not consider our nightlies for the time being instead of the very old, buggy stable?
 
-:warning: #### You should [backup your current KVIrc configuration](https://github.com/kvirc/KVIrc/wiki/FAQ#how-can-i-backup-my-settings) before proceeding with any major upgrades.
+#### :warning: You should [backup your current KVIrc configuration](https://github.com/kvirc/KVIrc/wiki/FAQ#how-can-i-backup-my-settings) before proceeding with any major upgrades.
 
 None of the builds are ever going to be bug free, but while the next 5.x is still being worked on, you can also help us [find those bugs and report them](https://github.com/kvirc/KVIrc/issues) and so help us make a better quality release.
 
