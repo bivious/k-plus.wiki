@@ -40,7 +40,7 @@ From [reporting bugs][issues], [proposing new features][issues-new], browsing th
 [faq]: https://github.com/kvirc/KVIrc/wiki/FAQ
 [getstuckin]: https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing
 [contribute]: https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repositories
-[downloads]: https://github.com/kvirc/KVIrc/wiki/Downloading-KVIrc's-nightly-source-or-binaries
+[downloads]: https://github.com/kvirc/KVIrc/wiki/Downloading-KVIrcs-nightly-source-or-binaries
 
 <!-- RANDOM LINKS  -->
 [issues]: https://github.com/kvirc/KVIrc/issues
