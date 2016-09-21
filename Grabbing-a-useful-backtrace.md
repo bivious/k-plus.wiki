@@ -1,4 +1,4 @@
-## How to create an useful backTrace
+## How to create a useful backtrace
 
 A backtrace (or stack trace) is a simple textual log of what a software is doing in that exact moment. For developers, having a backtrace of KVIrc in the moment when a bug occurs means being able to understand where the bug is situated in the source code (and eventually solve it).
 
@@ -34,7 +34,7 @@ This GDB was configured as "x86_64-slamd64-linux"...
 You are now inside the gdb console: from here you can start the KVIrc process using "r" (run) and pressing enter. If you need to pass some extra parameters to the KVIrc executable, append them to the "r" command, like this:
 
 ```
-(gdb) r -f n /root/.kvirc-test-config
+(gdb) r -f -n /root/.kvirc-test-config
 Starting program: /usr/local/bin/kvirc
 [Thread debugging using libthread_db enabled]
 [New Thread 0x7fb1a44da700 (LWP 25651)]
@@ -58,7 +58,7 @@ To un-pause the execution, use the "c" (continue) command and press enter:
 Continuing.
 ```
 
-Once KVIrc is running, try to reproduce the behaviour that triggers the bug for you: eg. if your KVIrc copy always crashes when you open a certain option window, try to do it now. If KVIrc crashes, you'll see its window freezing (like it did before when you tested the Ctrl+C key combination) and you'll be back to the gdb console.
+Once KVIrc is running, try to reproduce the behavior that triggers the bug for you: eg. if your KVIrc copy always crashes when you open a certain option window, try to do it now. If KVIrc crashes, you'll see its window freezing (like it did before when you tested the Ctrl+C key combination) and you'll be back to the gdb console.
 
 ```
 Program received signal SIGSEGV, Segmentation fault.
@@ -68,7 +68,7 @@ Program received signal SIGSEGV, Segmentation fault.
 (gdb) 
 ```
 
-Gdb is currently informing us that KVIrc received a "segmentation fault" signal, that is a signal sent to us by the operating system meaning "you've made something so bad that I have to kill your process now". A segmentation fault, more precisely, is a severe error in memory management. Gdb then tells us the exact point where the bug has occured: in the file optw_texticons.cpp, at line 134, and shows us the contents of that file at that line.
+Gdb is currently informing us that KVIrc received a "segmentation fault" signal, that is a signal sent to us by the operating system meaning "you've made something so bad that I have to kill your process now". A segmentation fault, more precisely, is a severe error in memory management. Gdb then tells us the exact point where the bug has occurred: in the file optw_texticons.cpp, at line 134, and shows us the contents of that file at that line.
 
 Now we'll ask KVIrc to produce a full backtrace, using the "bt full" (backtrace full) command and pressing enter:
 
