@@ -9,13 +9,13 @@ None of the builds are ever going to be bug free, but while the next 5.x is stil
 
 We realize some of you feel somewhat frustrated (as are we) and wonder why we dont *push* a stable release out now.  
 Part of answer is simple. KVIrc is an **open source** project, so it **depends** on [**peoples varied skills**](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing), **free time** **interest** and **goodwill** to help fix bugs add features and do general project related tasks **for what is a largely thankless & unpaid job**.  
-Together we can get the next release on its way sooner.  
+Together this effort can get the next release on its way sooner rather than later.  
 
-**Consider** also [donating your skills / time and expertise](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing) to help KVIrc project improve. 
+**Consider** [donating your skills / time and expertise](https://github.com/kvirc/KVIrc/wiki/Getting-involved-and-contributing) to help KVIrc project improve. 
 
 Thank you for reading and enjoy the latest source code and binary builds we have available for you below.
 
-**NOTE** Please remember to backup your settings and configuration directory between installs!
+**NOTE** Remember to backup your settings and configuration directory between upgrades!
 
 ## Source downloads (Master)
 Via Git
@@ -64,7 +64,7 @@ $ sudo apt-get install kvirc
 ```
 ######**Compiling: notes and information**
 
-If your preferred OS is not listed above please refer to the [Linux INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL.txt) or [OS X INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL-MacOS.txt) files for compilations instructions.
+If your preferred OS is not listed above, refer to the [Linux INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL.txt) or [OS X INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL-MacOS.txt) files for compilations instructions.
 
 Alternatively if you are familiar with source code packaging and providing / maintaining repositories for your preferred distro(s), you could instead help us extend the availability list above.
 
