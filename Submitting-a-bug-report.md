@@ -27,7 +27,7 @@ Use this syntax to make the report readable:
     Executable Information
     ```
 
-:warning: When reporting a crash, please attach a backtrace of the crash (if possible). This will speed up our work in solving the bug. If you don't know how to create a backtrace, read the following page: [Useful backtrace](https://github.com/kvirc/KVIrc/wiki/Useful-backtrace)
+:warning: When reporting a crash, please attach a backtrace of the crash (if possible). This will speed up our work in solving the bug. If you don't know how to create a backtrace, read the following page: [Useful backtrace](https://github.com/kvirc/KVIrc/wiki/Grabbing-a-useful-backtrace)
 
     ```
     stack trace goes here
