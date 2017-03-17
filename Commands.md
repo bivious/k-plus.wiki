@@ -1,5 +1,13 @@
 Todo: denote new commands since after version 4.2 in bold
 
+
+***
+Table of contents
+
+
+***
+
+
 ## A
 * about.kvirc	Shows the About KVIrc dialog
 * action.create	Defines a new action
@@ -403,3 +411,4 @@ Todo: denote new commands since after version 4.2 in bold
 * window.splitView	Splits the view of a channel window
 * window.undock	Undocks a window
 * window.unsplitView	Unsplits the view of a channel window
+***
