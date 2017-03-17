@@ -89,7 +89,7 @@ Thus the third icon in kvi_smallicon_02.png has id (2*16)+(3)-1 = 34.
 
 ## What happens when an user installs a theme
 
-When an user attempts to install a theme from the options dialog, KVIrc reads the themedata.kvc file and applies all the visual settings. This is an one-time action: the settings are applied only once from the themedata.kvc file and then are saved to the user's configuration files.
+When an user attempts to install a theme from the options dialog, KVIrc reads the [themedata.kvc](#themedatakvc) file and applies all the visual settings. This is an one-time action: the settings are applied only once from the [themedata.kvc](#themedatakvc) file and then are saved to the user's configuration files.
 
 In this way the user can freely change the individual settings without loosing them.
 
