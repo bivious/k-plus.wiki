@@ -90,7 +90,7 @@ To do so, subscribe to the [KVIrc mailing list](http://www.kvirc.net/?id=mailing
 
 # Step 0: Getting the right sources.
 
-First of all you need the Git version of KVIrc. To obtain the Git version you can follow the instructions on [http://www.kvirc.net/?id=git](http://www.kvirc.net/?id=git&lang=en).
+First of all you need the Git version of KVIrc. To obtain the Git version you can follow the instructions on https://github.com/kvirc/KVIrc/wiki/Cloning-the-Git-Source-Tree
 The translation stuff is in kvirc/po/
 
 # Step 1: Initialize the build environment
