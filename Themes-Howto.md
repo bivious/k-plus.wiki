@@ -81,12 +81,12 @@ Hints:
 			echo The icon by id %i is named %name
 			%i++
 		} while(%name != "")
-
+</pre>
 		The id's of the icons are just their ZERO_BASED indexes. 
 		The kvi_smallicon_<number>.png files are numbered in increasing order and contain 16 images each one.
 		kvi_smallicon_00.png contains images from 0 to 15, kvi_smallicon_01.png contains images 16 to 31 etc..
 		Thus the third icon in kvi_smallicon_02.png has id (2*16)+(3)-1 = 34.
-</pre>
+
 ## What happens when an user installs a theme
 
 When an user attempts to install a theme from the options dialog, KVIrc reads the themedata.kvc file and applies all the visual settings. This is an one-time action: the settings are applied only once from the themedata.kvc file and then are saved to the user's configuration files.
