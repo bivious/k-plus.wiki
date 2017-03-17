@@ -1,4 +1,4 @@
-Todo: denote new commands since after 4.20 in bold
+Todo: denote new commands since after version 4.2 in bold
 
 * about.kvirc	Shows the About KVIrc dialog
 * action.create	Defines a new action
@@ -98,7 +98,7 @@ Todo: denote new commands since after 4.20 in bold
 * file.writeLines	Writes an array of lines to a file
 * filetransferwindow.clear	Clears the list of transfers
 * filetransferwindow.open	Opens the file transfer window
-* fish.keyx		sets up a blowfish-cbc encryption key for both users, keyx = key exchange (using DH1080)
+* **fish.keyx		sets up a blowfish-cbc encryption key for both users, keyx = key exchange (using DH1080)**
 * for	Iteration control command
 * foreach	Iteration command
 * function	A synonym for alias
