@@ -4,14 +4,14 @@
 
 ### General notes for the installation of the release 4.0 of KVIrc
 
-1.  [Minimal Requirements](http://www.kvirc.net/?id=install&lang=en#requirements)
-2.  [Configuring the Environment](http://www.kvirc.net/?id=install&lang=en#configure)
-3.  [Interactive Mode](http://www.kvirc.net/?id=install&lang=en#interactive)
-4.  [Compiling](http://www.kvirc.net/?id=install&lang=en#compile)
-5.  [Compiling on OS X](http://www.kvirc.net/?id=install&lang=en#compile-mac)
-6.  [Compiling on Win32](http://www.kvirc.net/?id=install&lang=en#compile-win)
-7.  [Hacker-level Installation](http://www.kvirc.net/?id=install&lang=en#hacker)
-8.  [Creating a KVIrc Package](http://www.kvirc.net/?id=install&lang=en#package)
+1.  [Minimal Requirements](#requirements)
+2.  [Configuring the Environment](#configure)
+3.  [Interactive Mode](#interactive)
+4.  [Compiling](#compile)
+5.  [Compiling on OS X](#compile-mac)
+6.  [Compiling on Win32](#compile-win)
+7.  [Hacker-level Installation](#hacker)
+8.  [Creating a KVIrc Package](#package)
 
 </div>
 
