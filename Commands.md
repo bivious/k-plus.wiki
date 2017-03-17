@@ -1,5 +1,6 @@
 Todo: denote new commands since after version 4.2 in bold
 
+## A
 * about.kvirc	Shows the About KVIrc dialog
 * action.create	Defines a new action
 * action.destroy	Destroy an action
@@ -29,12 +30,16 @@ Todo: denote new commands since after version 4.2 in bold
 * avatar.unset	Unsets the local user's avatar
 * away	Puts you into 'away' state
 * awhois	Asynchronous WHOIS
+
+## B
 * back	Allows you to return from being away
 * ban	Sets ban masks for the channel
 * beep	Beep beep!
 * break	Interrupts an iteration loop
 * button	Adds/removes/changes user definable buttons
 * buttonctl	changes user definable buttons
+
+## C
 * CTCP	Sends a CTCP message
 * cap	Sends a CAP command
 * chanadmin	Sets chan admin status from the specified users
@@ -52,6 +57,8 @@ Todo: denote new commands since after version 4.2 in bold
 * config.write	Writes a data field to a config file
 * context.clearqueue	Removes messages from the socked output queue.
 * continue	Continues an iteration loop
+
+## D
 * dcc.abort	Aborts a DCC session
 * dcc.chat	Starts a DCC chat connection
 * dcc.get	Requests a file
@@ -77,6 +84,8 @@ Todo: denote new commands since after version 4.2 in bold
 * dialog.textinput	Shows a dialog that accepts user input as text
 * die	Prints an error message and stops the script
 * do	Iteration command
+
+## E
 * echo	Outputs text to a KVIrc window
 * echoprivmsg	Outputs text to a KVIrc window
 * error	Prints an error message and stops the script
@@ -86,6 +95,8 @@ Todo: denote new commands since after version 4.2 in bold
 * eventeditor.open	Shows the event editor
 * exec	Asynchronous execution of external programs
 * exit	Closes KVIrc
+
+## F
 * file.addimagepath	Adds a path to the image search path list
 * file.copy	Makes a copy of a file
 * file.delimagepath	Removes a path from the image search path list
@@ -102,7 +113,11 @@ Todo: denote new commands since after version 4.2 in bold
 * for	Iteration control command
 * foreach	Iteration command
 * function	A synonym for alias
+
+## G
 * global	Explicitly declares global variables
+
+## H
 * halfop	Sets halfop status to the specified users
 * halt	Stops the execution of the current script
 * help.open	Shows a help document
@@ -110,6 +125,8 @@ Todo: denote new commands since after version 4.2 in bold
 * host	DNS lookup
 * http.asyncGet	Retrieves a file via HTTP GET and triggers a callback
 * http.get	Retrieves a file via HTTP GET
+
+## I
 * ident.start	Starts the builtin Ident service
 * ident.stop	Stops the Ident service
 * if	Flow control command
@@ -119,9 +136,15 @@ Todo: denote new commands since after version 4.2 in bold
 * invite	Invites a user to a channel
 * iograph.open	Opens the I/O Traffic Graph chart
 * ison	Checks if a user is online
+
+## J
 * join	Joins the specified channels
+
+## K
 * kick	Kicks a user from a channel
 * killtimer	Stops a timer
+
+## L
 * leave	Alias for part
 * links.open	Opens a links window
 * links	Lists server links
@@ -133,6 +156,8 @@ Todo: denote new commands since after version 4.2 in bold
 * log.stop	Stops logging in a specified window
 * logview.open	Opens the log viewer window
 * lusers	Requests statistics about users on IRC
+
+## M
 * map	Displays a map of connected servers
 * me	Sends a CTCP ACTION
 * mediaplayer.detect	Detects the media player interface to use
@@ -159,11 +184,15 @@ Todo: denote new commands since after version 4.2 in bold
 * msg	Alias for privmsg
 * my.startIdleTimer	Starts a global idle hook
 * my.stopIdleTimer	Stops a global idle hook
+
+## N
 * nick	Changes your nickname
 * notice	Sends a private notice
 * notifier.hide	Hides the notifier window
 * notifier.message	Adds a message to the notifier window
 * notifier.show	Shows the notifier window
+
+## O
 * objects.clear	Removes all the user class definitions
 * objects.connect	Connects a signal to a slot
 * objects.disconnect	Disconnects a signal from a slot
@@ -178,6 +207,8 @@ Todo: denote new commands since after version 4.2 in bold
 * options.edit [-n]	Shows a single options page
 * options.pages	Lists the option pages
 * options.save	Saves the configuration to disk
+
+## P
 * package.extractfield	Extract a package binary field and save it to a file.
 * parse	Executes commands from a file
 * part	Leaves the specified channels
@@ -213,9 +244,13 @@ Todo: denote new commands since after version 4.2 in bold
 * python.begin	Starts a Python code snippet
 * python.destroy	Destroys a Python execution context
 * python.end	Ends a Python code snippet
+
+## Q
 * query	Opens one or more query windows
 * quit	Terminates the current IRC connection or the entire application
 * quote	Builtin alias for RAW
+
+## R
 * raise	Raises the KVIrc frame window
 * raw	Sends RAW data to the server
 * raweditor.open	Shows the RAW events editor
@@ -236,6 +271,8 @@ Todo: denote new commands since after version 4.2 in bold
 * reguser.wizard	Shows a registration wizard dialog
 * return	Returns from the current command sequence and sets it return value
 * run	Runs an external process
+
+## S
 * say	Type text in a window
 * server	Connects to the specified server
 * serverdb.addNetwork	Adds a network
@@ -287,6 +324,8 @@ Todo: denote new commands since after version 4.2 in bold
 * system.setClipboard	Sets the current system clipboard contents
 * system.setSelection	Sets the current system selection contents
 * system.setenv	Sets an environment variable
+
+## T
 * term.open	Shows a terminal emulator
 * texticons.set	Sets texticon data
 * theme.apply	Apply a theme.
@@ -326,6 +365,8 @@ Todo: denote new commands since after version 4.2 in bold
 * trayicon.show	Shows the tray icon (dock widget)
 * trload	Loads a translation catalogue
 * trunload	Unloads a translation catalogue
+
+## U
 * unban	Unsets ban masks for the channel
 * unset	Unsets a set of variables
 * upnp.addPortMapping	Add a port mapping to gateway using UPnP
@@ -334,8 +375,12 @@ Todo: denote new commands since after version 4.2 in bold
 * url.config	Loads URL list module
 * url.list	Opens URL list
 * userop	Sets userop flag for the specified users
+
+## V
 * version	Requests the version of a server
 * voice	Sets voice flag for the specified users
+
+## W
 * wallops	Broadcasts a WALLOPS message
 * warning	Prints a warning message
 * while	Iteration command
