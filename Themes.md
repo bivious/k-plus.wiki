@@ -13,7 +13,7 @@
     4.  Double-click the new theme.
     5.  Enjoy :)
 *   **How can I create a theme?**  
-    There is a small how-to, you can find it [here](ftp://ftp.kvirc.de/pub/kvirc/themes/themes.howto.txt) and an Italian version [here](http://kvirc.virg0.org/docs/themes.howto_it.pdf).  
+    There is a small how-to, you can find it [here](https://github.com/kvirc/KVIrc/wiki/Themes-Howto) and an Italian version [here](http://kvirc.virg0.org/docs/themes.howto_it.pdf).  
     The English how-to is also included in the KVIrc distribution package.
 *   **I've made a theme. How can I share it?**  
     You can send it to [HelLViS69](mailto:hellvis69%20[at]%20gmail%20[dot]%20com) including a theme name, description, version, nickname, homepage and email, allowing us or not to display it on the page.
