@@ -1,5 +1,4 @@
-Todo: denote new commands since after version 4.2 in bold
-
+>## ![img-construction][img-construction] denote new commands since after version 4.2 in **bold** or some icon marker.
 
 ***
 Table of contents
@@ -412,3 +411,6 @@ Table of contents
 * window.undock	Undocks a window
 * window.unsplitView	Unsplits the view of a channel window
 ***
+
+<!-- WIKI IMAGES -->
+[img-construction]: https://github.com/kvirc/KVIrc/wiki/images/construction.png
