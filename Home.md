@@ -21,13 +21,18 @@ From [reporting bugs][issues], [proposing new features][issues-new], browsing th
 |    **[Read our FAQ][faq]**   |  **[Getting involved][getstuckin]** |    **[Contributing via PR][contribute]**    |           **[Downloads][downloads]**         |
 
 
-### Guides
+### Guides & Tutorials
+<!-- Keeping this table formatting as is helps with editing! -->
+<!-- Added placeholders for new future content, this should help whoever sometime in future, just remove comment brackets and add text -->
+<!-- This Table is a mirror of the sidebar, so don't forget that!! I did ;) -->
 
-|  [![img-how-to][img-how-to]][howto0]  |     [![img-how-to][img-how-to]][howto1]     | [![img-how-to][img-how-to]][howto2] |    [![img-how-to][img-how-to]][howto3]   |
-|  :---------------------------------:  |  :---------------------------------------:  |  :-------------------------------:  |  :------------------------------------:  |
-| **[Submitting a bug report][howto0]** |      **[Organizing aliases][howto1]**       |  **[Keyboard shortcuts][howto2]**   | **[Porting scripts to KVIrc 4][howto3]** |
-|  [![img-how-to][img-how-to]][howto4]  |     [![img-how-to][img-how-to]][howto5]     |                                     |                                          |
-| **[Updating translations][howto4]**   | **[Grabbing a useful stacktrace][howto5]**  |                                     |                                          |
+|    [![img-how-to][img-how-to]][howto0]   |     [![img-how-to][img-how-to]][howto1]     |     [![img-how-to][img-how-to]][howto2]     |      [![img-how-to][img-how-to]][howto3]      |
+|  :------------------------------------:  |  :---------------------------------------:  |  :---------------------------------------:  |  :-----------------------------------------:  |
+|         **[Installation][howto0]**       |    **[Submitting a bug reports][howto1]**   |      **[Organizing aliases][howto2]**       |      **[Keyboard shortcuts][howto3]**         |
+|    [![img-how-to][img-how-to]][howto4]   |     [![img-how-to][img-how-to]][howto5]     |     [![img-how-to][img-how-to]][howto6]     |      [![img-how-to][img-how-to]][howto7]      |
+| **[Porting scripts to KVIrc 4][howto4]** |     **[Updating translations][howto5]**     |  **[Grabbing a useful stacktrace][howto6]** |             **[Commands][howto7]**            |
+|   [![img-how-to][img-how-to]][howto8]    |     [![img-how-to][img-how-to]][howto9]     |     [![img-how-to][img-how-to]][howto10]    |      [![img-how-to][img-how-to]][howto11]     |
+|         **[Tutorials][howto8]**          |   <!-- **[Some Description][howto9]** -->   |  <!-- **[Some Description][howto10]** -->   |   <!-- **[Some Description][howto10]** -->    |
 
 <!-- ######################################################################################## -->
 
@@ -47,13 +52,19 @@ From [reporting bugs][issues], [proposing new features][issues-new], browsing th
 [issues-new]: https://github.com/kvirc/KVIrc/issues/new
 [commits]: https://github.com/kvirc/KVIrc/commits/master
 
-<!-- GUIDES  -->
-[howto0]: https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report
-[howto1]: https://github.com/kvirc/KVIrc/wiki/Use-namespaces-to-organise-aliases
-[howto2]: https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts
-[howto3]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4
-[howto4]: https://github.com/kvirc/KVIrc/wiki/Updating-KVIrc's-translations
-[howto5]: https://github.com/kvirc/KVIrc/wiki/Grabbing-a-useful-backtrace
+<!-- GUIDES & TUTORIALS -->
+[howto0]: https://github.com/kvirc/KVIrc/wiki/installation
+[howto1]: https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report
+[howto2]: https://github.com/kvirc/KVIrc/wiki/Use-namespaces-to-organise-aliases
+[howto3]: https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts
+[howto4]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4
+[howto5]: https://github.com/kvirc/KVIrc/wiki/Updating-KVIrc's-translations
+[howto6]: https://github.com/kvirc/KVIrc/wiki/Grabbing-a-useful-backtrace
+[howto7]: https://github.com/kvirc/KVIrc/wiki/commands
+[howto8]: https://github.com/kvirc/KVIrc/wiki/tutorials
+[howto9]: https://github.com/kvirc/KVIrc/wiki/
+[howto10]: https://github.com/kvirc/KVIrc/wiki/
+[howto11]: https://github.com/kvirc/KVIrc/wiki/
 
 <!-- RELATED  -->
 [related0]: https://github.com/kvirc/KVIrc/blob/master/doc/FAQ
