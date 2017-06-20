@@ -1,5 +1,3 @@
-# Tutorials
-
 <div class="column1-unit">
 
 # The Art Of Scripting
