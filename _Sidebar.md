@@ -5,14 +5,17 @@
 * [Contributing via PR][contribute]
 * [Downloads][downloads]  
 
-##### Guides
+##### Guides & Tutorials
 
-* [Submitting a bug report][howto0]
-* [Organizing aliases][howto1]
-* [Keyboard shortcuts][howto2]
-* [Porting scripts][howto3]
-* [Updating translations][howto4]
-* [Grabbing a stacktrace][howto5]
+* [Installation][howto0]
+* [Submitting a bug report][howto1]
+* [Organizing aliases][howto2]
+* [Keyboard shortcuts][howto3]
+* [Porting scripts][howto4]
+* [Updating translations][howto5]
+* [Grabbing a stacktrace][howto6]
+* [Commands][howto7]
+* [Tutorials][howto8]
 
 ##### Related
 
@@ -27,12 +30,15 @@
 [contribute]: https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repositories
 [downloads]: https://github.com/kvirc/KVIrc/wiki/Downloading-KVIrcs-nightly-source-or-binaries
 
-[howto0]: https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report
-[howto1]: https://github.com/kvirc/KVIrc/wiki/Use-namespaces-to-organise-aliases
-[howto2]: https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts
-[howto3]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4
-[howto4]: https://github.com/kvirc/KVIrc/wiki/Updating-KVIrc's-translations
-[howto5]: https://github.com/kvirc/KVIrc/wiki/Grabbing-a-useful-backtrace
+[howto0]: https://github.com/kvirc/KVIrc/wiki/installation
+[howto1]: https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report
+[howto2]: https://github.com/kvirc/KVIrc/wiki/Use-namespaces-to-organise-aliases
+[howto3]: https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts
+[howto4]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4
+[howto5]: https://github.com/kvirc/KVIrc/wiki/Updating-KVIrc's-translations
+[howto6]: https://github.com/kvirc/KVIrc/wiki/Grabbing-a-useful-backtrace
+[howto7]: https://github.com/kvirc/KVIrc/wiki/commands
+[howto8]: https://github.com/kvirc/KVIrc/wiki/tutorials
 
 [related0]: https://github.com/kvirc/KVIrc/blob/master/doc/FAQ
 [related1]: https://github.com/kvirc/KVIrc/tree/master/doc
