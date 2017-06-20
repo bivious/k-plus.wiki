@@ -1,1 +1,0 @@
-https://github.com/kvirc/KVIrc/wiki/Downloading-KVIrcs-nightly-source-or-binaries
