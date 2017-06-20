@@ -1,4 +1,6 @@
-<div class="column1-unit">
+>## ![img-construction][img-construction] Contents of this page may need cleanup or updating.
+
+div class="column1-unit">
 
 ### General notes for the installation of the release 4.0 of KVIrc
 
@@ -437,3 +439,6 @@ Alternatively, you can try the experimental CPack support included in CMakeLists
 That's all folks.
 
 </div>
+
+<!-- WIKI IMAGES -->
+[img-construction]: https://github.com/kvirc/KVIrc/wiki/images/construction.png
