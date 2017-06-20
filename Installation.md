@@ -1,5 +1,3 @@
-# Installation
-
 <div class="column1-unit">
 
 ### General notes for the installation of the release 4.0 of KVIrc
