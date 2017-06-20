@@ -1,3 +1,5 @@
+>## ![img-construction][img-construction] Some tutorials may need updating and translating to English.
+
 <div class="column1-unit">
 
 # The Art Of Scripting
@@ -68,3 +70,6 @@
 If you have written a FAQ, tutorial or guide to KVIrc in any language please drop a mail to [HelLViS69](mailto:hellvis69%20[at]%20gmail%20[dot]%20com) :)
 
 </div>
+
+<!-- WIKI IMAGES -->
+[img-construction]: https://github.com/kvirc/KVIrc/wiki/images/construction.png
