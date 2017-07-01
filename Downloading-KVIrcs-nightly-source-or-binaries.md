@@ -33,6 +33,7 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 | ![img-ubuntu][img-ubuntu]   | [KVIrc Official ppa](https://launchpad.net/~kvirc/+archive/ubuntu/kvirc) | Nightly |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```                | Nightly |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/stretch/ stretch main```              | Nightly |
+| ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/buster/ buster main```                | Nightly |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```                      | Nightly |
 
 ###### Ubuntu instructions
