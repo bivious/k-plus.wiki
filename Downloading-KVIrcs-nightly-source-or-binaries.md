@@ -28,7 +28,7 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 
 | OS                          | Details                                                          | Cycle                       |
 | :-------------------------- | :----------------------------------------------------------------------: | :------ |
-| ![img-windows][img-windows] | [kvirc.d00p.de](http://kvirc.d00p.de)                                    | Nightly |
+| ![img-windows][img-windows] | [AppVeyor](https://github.com/kvirc/KVIrc/wiki/How-to-download-a-nightly-build-for-Windows-from-AppVeyor)                                    | Nightly |
 | ![img-apple][img-apple]     | [kvirc.staticfox.net](https://kvirc.staticfox.net)                       | Nightly |
 | ![img-ubuntu][img-ubuntu]   | [KVIrc Official ppa](https://launchpad.net/~kvirc/+archive/ubuntu/kvirc) | Nightly |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```                | Nightly |
