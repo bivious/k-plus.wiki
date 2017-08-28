@@ -28,7 +28,7 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 
 | OS                          | Details                                                          | Cycle                       |
 | :-------------------------- | :----------------------------------------------------------------------: | :------ |
-| ![img-windows][img-windows] | [AppVeyor](https://github.com/kvirc/KVIrc/wiki/How-to-download-a-nightly-build-for-Windows-from-AppVeyor)                                    | Nightly |
+| ![img-windows][img-windows] | [AppVeyor Artifacts](https://git.io/v5GYq)                               | Nightly |
 | ![img-apple][img-apple]     | [kvirc.staticfox.net](https://kvirc.staticfox.net)                       | Nightly |
 | ![img-ubuntu][img-ubuntu]   | [KVIrc Official ppa](https://launchpad.net/~kvirc/+archive/ubuntu/kvirc) | Nightly |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```                | Nightly |
@@ -36,9 +36,16 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/buster/ buster main```                | Nightly |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```                      | Nightly |
 
-###### Ubuntu instructions
+#### Windows Appveyor artifacts instructions
+:mans_shoe: Visit [Appveyor Artifacts](https://ci.appveyor.com/project/DarthGandalf/kvirc/branch/master)  
+:mans_shoe: Select the build you're interested in. You can choose between **debug** and **release** builds, both 32-bit (x86) or 64-bit (x86_64).  
+:mans_shoe: Click on the **_Artifacts_** tab located on the right.  
+:mans_shoe: Click on the installer to download it. Looks like e.g. ```KVIrc-4.9.2-dev-git-7162-g5d1b8667f-x86_64.exe```
+
+
+#### Ubuntu instructions
 :mans_shoe: Add the ppa to your system update and install.
-```
+```bash
 $ sudo add-apt-repository ppa:kvirc/kvirc
 $ apt-get update
 $ sudo apt-get install kvirc
@@ -46,7 +53,7 @@ $ sudo apt-get install kvirc
 >**Note:** ppa provides nightly builds for 14.04LTS, 15.10 and 16.04LTS for Ubuntu and variants.  
   Other earlier or newer versions requires manual compilation for nightly source at this time.
 
-###### Debian instructions:
+#### Debian instructions:
 :mans_shoe: Edit your ```/etc/apt/sources.list```
 ```bash
 $ sudo nano /etc/apt/sources.list
@@ -61,7 +68,7 @@ $ wget -O - http://notesalexp.org/kvirc/alexp_key.asc | apt-key add -
 $ apt-get update
 $ sudo apt-get install kvirc
 ```
-###### **Compiling: notes and information**
+##### **Compiling: notes and information**
 
 If your preferred OS is not listed above, refer to the [Linux INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL.txt) or [OS X INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL-MacOS.txt) files for compilations instructions.
 
