@@ -40,7 +40,8 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 :mans_shoe: Visit [Appveyor Artifacts](https://ci.appveyor.com/project/DarthGandalf/kvirc/branch/master)  
 :mans_shoe: Select the build you're interested in. You can choose between **debug** and **release** builds, both 32-bit (x86) or 64-bit (x86_64).  
 :mans_shoe: Click on the **_Artifacts_** tab located on the right.  
-:mans_shoe: Click on the installer to download it. Looks like e.g. ```KVIrc-4.9.2-dev-git-7162-g5d1b8667f-x86_64.exe```
+:mans_shoe: Click on the installer to download it.  
+File looks like e.g. ```KVIrc-4.9.2-dev-git-7162-g5d1b8667f-x86_64.exe```
 
 
 #### Ubuntu instructions
