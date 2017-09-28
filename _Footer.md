@@ -1,3 +1,3 @@
 <p align="center">
-  <b>KVIrc Wiki - © 2016 The KVIrc Development Team</b>
+    <b>K+ Wiki - 2017 - <a href="https://github.com/bivious/k-plus/wiki/LICENCE" class="wiki-link" title="GNU-FDL v1.3">GNU-FDL v1.3</a></b>
 </p>

@@ -1,444 +1,636 @@
->## ![img-construction][img-construction] Contents of this page may need cleanup or updating.
+<!-- Dont remove this entry, in case its needed in future, just comment it out
+>## ![img-broom][img-broom] Contents of this page may need cleanup or updating.
+-->
+## Preface
 
-<div class="column1-unit">
+This page contains compile notes and installation of the 4.x.x binaries of K+.
+In this page you can find all basic information from grabbing the source code from GitHub,
+to the dependencies required in order to compile binaries and install them.
 
-### General notes for the installation of the release 4.0 of KVIrc
+This page is an updated version of [INSTALL.txt](https://github.com/bivious/k-plus/blob/master/doc/INSTALL.txt).  
 
-1.  [Minimal Requirements](#requirements)
-2.  [Configuring the Environment](#configure)
-3.  [Interactive Mode](#interactive)
-4.  [Compiling](#compile)
-5.  [Compiling on OS X](#compile-mac)
-6.  [Compiling on Win32](#compile-win)
-7.  [Hacker-level Installation](#hacker)
-8.  [Creating a KVIrc Package](#package)
+>**Note:** It isn't practical to cover all Linux distributions in this document.  
+Additional distro specific documentation in similar format is welcome.
 
-</div>
+---
+#### Table of contents
 
-<a name="requirements"></a>
+[1. Introduction](#1-introduction)  
+[2. Hacker Installation - Advanced or power users](#2-hacker-installation---advanced-or-power-users)  
+[3. Dependencies and requirements](#3-dependencies-and-requirements)  
+[4. Configuring the environment](#4-configuring-the-environment)  
+[5. Getting and updating the source code](#5-getting-and-updating-the-source-code)  
+[6. Configuring KVIrc](#6-configuring-kvirc)  
+[7. Interactive CMake KVIrc configuration](#7-interactive-cmake-kvirc-configuration)  
+[8. Compiling KVIrc](#8-compiling-kvirc)  
+[9. Compiling on macOS](#9-compiling-on-macos)  
+[10. Compiling on Windows](#10-compiling-on-windows)  
+[11. Creating a KVIrc package](#11-creating-a-kvirc-package)  
 
-# Minimal Requirements
+---
 
-<div class="column1-unit">
+## 1. Introduction
 
-In order to compile KVIrc 4.0 you need at least these software libraries:
+If you have found this document in a binary distribution then
+KVIrc has been probably already installed by your distros package
+manager and maybe something is not working as expected. In this case
+this document and the accompanying F.A.Q. can help you determining
+the issue.
 
-*   [Qt GUI Toolkit 4.6](http://www.kvirc.net/?id=install&lang=en#qt) - <a>http://qt-project.org</a>
-*   [CMake 2.6.4](http://www.kvirc.net/?id=install&lang=en#cmake) - <a>http://www.cmake.org</a>
-*   [C++ compiler](http://www.kvirc.net/?id=install&lang=en#cpp) - <a>http://gcc.gnu.org</a>
-*   [Pthread](http://www.kvirc.net/?id=install&lang=en#pthread)
-*   [Dynamic Linker](http://www.kvirc.net/?id=install&lang=en#dl)
-*   [KDE (Optional)](http://www.kvirc.net/?id=install&lang=en#kde) - <a>http://www.kde.org</a>
-*   [GNU gettext (Optional)](http://www.kvirc.net/?id=install&lang=en#gettext) - <a>http://www.gnu.org/software/gettext</a>
-*   [OpenSSL (Optional)](http://www.kvirc.net/?id=install&lang=en#ssl) - <a>http://www.openssl.org</a>
-*   [Perl (Optional)](http://www.kvirc.net/?id=install&lang=en#perl) - <a>http://www.perl.com</a>
-*   [Sound System](http://www.kvirc.net/?id=install&lang=en#sound)
+This doc provides fully working instructions for Ubuntu or variants.
+Compiling KVIrc in your preferred Linux distributions is possible,
+provided the minimum required dependencies and their versions are met.
 
-<a name="qt"></a>
+From here on in this doc refers to "Ubuntu or variants", where variants
+are distributions classed as Ubuntu derivatives.
 
-### **Qt GUI Toolkit**
+>**Note:** lines prefixed with `$` or `0.` or `1.`:
 
-If your distro has KDE installed then Qt is already installed. If not, simply install qt4 from your distro's repositories.
+`$`  Is a  representation of the command prompt on your shell.  
+`0.` Prefix is the default command variation.  
+`1.` Prefix is a possible variation of the command.  
 
-So before running Cmake make sure that the environment variable $QTDIR points to the right location. This will help in finding the correct version of Qt.
+ >**Note:** If anyone could find the time to test KVIrc with ICC please let us know!
 
-You might eventually set it with the command:
+## 2. Hacker Installation - Advanced or power users
 
-`# export QTDIR="your Qt dir"`
+First of all, if you often compile applications from source on Linux
+and you know how to solve dependency problems then well, KVIrc is not
+very different. It uses a build system based on CMake and follows its
+standard procedures.
 
-On my system qt is installed in /usr/lib64/qt so I actually execute:
+If you feel brave try:
+```bash
+$ cd <k-plus_source_directory>  // (usually k-plus)
+$ mkdir build
+$ cd build
+$ ccmake ..
+$ make
+$ sudo make install
+```
 
-`# export QTDIR=/usr/lib64/qt`
+If something goes wrong with the above procedure then you should read
+the step-by-step instructions below.
 
-To check you have the right version of Qt, simply run:
+## 3. Dependencies and requirements
 
-`# qmake -v`
+KVIrc compilation process depends on a set of tools and development libraries.
+Some of them are **strictly required** (the process will fail without them)
+and some are optional. The ones marked as "preferred" are optional but
+without them KVIrc may lack some fundamental features.
 
-On my system the output is:
+>**Note:** Where OpenSSL is concerned, you should check it is legal to use
+cryptographic libraries in your Country.
 
-`QMake version 2.01a
-Using Qt version 4.7.2 in /usr/lib64/qt/lib`
+In order to compile KVIrc you will need:
+<!--
+Table Markdown Notes
+left align   | :---- |
+right align  | ----: |
+center align | :---: |
+-->
 
-If you have multiple versions of Qt4 installed in your system and you want to use a specific version, exporting QTDIR won't suffice. Since the CMake module searching for Qt4 uses qmake itself to determine the Qt4 library dir, you can set your PATH to have CMake using using your preferred qmake version:
+| Library                  | Dependence | Version   |
+| :----------------------- | :--------- | :-------- |
+| C++ compiler             | Required   |           |
+| CMake                    | Required   | >= 3.1.0  |
+| CMake GUI                | Optional   | >= 3.1.0  |
+| Doxygen                  | Optional   |           |
+| pkg-config               | Required   |           |
+| git-core                 | Preferred  |           |
+| Pthreads                 | Required   |           |
+| ZLib                     | Required   | >= 1.2.8  |
+| X Rendering Extension    | Required   |           |
+| X11 client-side library  | Required   |           |
+| Qt GUI Toolkit           | Required   | >= 5.5.x  |
+| KDE                      | Optional   |           |
+| Enchant                  | Optional   |           |
+| Phonon framework (Audio) | preferred  |           |
+| Qt Multimedia (Audio)    | Optional   |           |
+| OpenSSL                  | Optional   |           |
+| GSM speech compressor    | Optional   |           |
+| GNU gettext              | Optional   |           |
+| Python                   | Optional   |           |
+| Perl                     | Preferred  | >= 5.004 but 5.10 recommended   |
 
-`#PATH=/opt/qt4.7/bin/:$PATH cmake ..`
+>**Note:** For further information on these libraries read [4. Configuring the environment](#4-configuring-the-environment)
 
-Please note that compiling with KDE4 support enabled will force KVIrc to link against the Qt4 version that KDE4 is using, and this may lead to problems in linking. Disabling KDE4 support is the only known solution at the moment.
-Note also that you'll need to override the Qt libraries used when running KVIrc:
+For CMake >= 3.1.0 run:
 
-`#LD_LIBRARY_PATH=/opt/qt4.7/lib/ kvirc4`
+>**Note:** PPA for CMake for Ubuntu and variants <= 14.04 LTS:
 
-<a name="cmake"></a>
+```bash
+$ sudo add-apt-repository ppa:kvirc/kvirc -y
+$ sudo apt-get update
+```
+For Ubuntu or variant distributions the complete list of dependencies  
+and installation command is:
 
-### **CMake**
+```bash
+$ sudo apt-get install build-essential cmake cmake-curses-gui doxygen git-core \
+libenchant-dev libgettextpo-dev libgsm1-dev libperl-dev libpthread-stubs0-dev \
+libssl-dev libx11-dev libxrender-dev pkg-config python-dev zlib1g-dev
+```
+>**Note:** KVIrc is complied by default against Qt5.x, those libraries are:
 
-This is usually included in the last distros.
-To check which Cmake you have, simply run
+```bash
+$ sudo apt-get install libqt5webkit5-dev libqt5svg5-dev \
+libqt5x11extras5-dev qtbase5-dev
+```
+>**Note:** An audio support backend is required for audio the choices are as follows:
 
-`# cmake --version`
+Compiling KVIrc with qtmultimedia5 audio support:
+```bash
+$ sudo apt-get install qtmultimedia5-dev
+```
 
-On my system the output is:
+Compiling KVIrc with phonon audio support:
+```bash
+$ sudo apt-get install libphonon4qt5-dev libphonon4qt5experimental-dev
+```
+>**Note:** When using Phonon, a working phonon-backend should be installed,
+else you may not get any audio coming out your speakers at runtime.
 
-`cmake version 2.8.3`
+## 4. Configuring the environment
 
-<a name="cpp"></a>
+If your distribution is sane, installing the development packages should set up
+your environment variables correctly. You will know that something is wrong when
+you run CMake, the configuration output will complain if paths are not found.
 
-### **C++ Compiler**
+If the CMake configuration terminates successfully you can skip directly to step 5.
 
-You need a decent C++ compiler. Usually under Linux it is gcc from GNU tools. It is preferred to use gcc 4.3.
-To check your gcc version, just run:
+However when this is not the case you may need to export the path variables manually.
+e.g. $QTDIR.
 
-`# gcc -v`
+>**Note:** Where x is the KVIrc's currently supported Qt version.
+Current only Qt supported version is 5.x.x
 
-On my system the output is:
+For x86 e.g.
+```bash
+$ export QTDIR=/usr/lib/qtx
+```
 
-`Reading specs from /usr/lib64/gcc/x86_64-slackware-linux/4.5.2/specs
-COLLECT_GCC=gcc
-COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-slackware-linux/4.5.2/lto-wrapper
-Target: x86_64-slackware-linux
-Configured with: ../gcc-4.5.2/configure --prefix=/usr --libdir=/usr/lib64
---mandir=/usr/man --infodir=/usr/info --enable-shared --enable-bootstrap
---enable-languages=ada,c,c++,fortran,java,objc,lto --enable-threads=posix
---enable-checking=release --with-system-zlib --enable-libssp --enable-lto
---with-python-dir=/lib64/python2.6/site-packages --disable-libunwind-exceptions
---enable-__cxa_atexit --with-gnu-ld --verbose --disable-multilib
---target=x86_64-slackware-linux --build=x86_64-slackware-linux --host=x86_64-slackware-linux
-Thread model: posix
-gcc version 4.5.2 (GCC)`
+For x86_64 e.g.
+```bash
+$ export QTDIR=/usr/lib/x86_64-linux-gnu/qtx
+```
+>**Note:** If you have multiple distinct versions of the same Qt5.x installed
+and want to use a specific version, exporting QTDIR won't suffice, since the
+CMake module searching for Qt5.x uses qmake itself to determine the Qt5.x library dir.
 
-<a name="pthread"></a>
+You can set your $PATH variable to have CMake using your specified Qtx.x version:
+```bash
+$ PATH=/opt/qtx.x/bin/:$PATH cmake ..
+```
+>**Note:** See step [6. Configuring KVIrc](#6-configuring-kvirc) for supported CMake configuration flags.
+The trailing dots are required when you build out-of-source
+or CMake will likely fail.
 
-### **Pthread Implementation**
+### KDE (Optional)
 
-This is usually included in your distribution and is probably already installed. The library is called libpthread.so.
-You can look for it with the "find" command:
-
-`# find / -name libpthread.so`
-
-On my system the output is:
-
-`# /usr/lib64/libpthread.so`
-
-If you don't have it (CMake will tell you) you can download it from your favorite GNU mirror.
-The configure script will also fail if the library is hidden somewhere on your system (e.g. not in /lib , /usr/lib or /usr/local/lib): you should probably move it.
-
-<a name="dl"></a>
-
-### **Dynamic Linker Interface**
-
-You need the dynamic linker interface library libdl.so.
-This is usually installed on your system , so don't care until configure complains about it. Some system have the interface builtin in libc.
-
-<a name="kde"></a>
-
-### **KDE (Optional)**
-
-If you want to compile the KDE integration support you obviously need KDE.
+If you want to compile the KDE integration support, you obviously need KDE.
 The kdelibs package should suffice.
 
-So before running Cmake make sure that the environment variable $KDEDIR points to the right location.
+### Pthread implementation (Required)
 
-You might eventually set it with the command:
+This is usually included in your distribution and is probably already
+installed. In Ubuntu or variants the library is libpthread-stubs0-dev.
+The library is called libpthread.so. You can search for it using the "find"
+or, at your option, "locate" command.
+```bash
+0. $ find / -name libpthread*
 
-`# export KDEDIR="your KDE dir"`
+1. $ locate -i "libpthread*"
+```
 
-In my case KDE is installed in /usr so I use:
+### GNU gettext (Optional)
 
-`# export KDEDIR=/usr`
+If you use KVIrc in a language other than English, then you need
+the GNU gettext package. In particular KVIrc uses msgfmt.
 
-<a name="gettext"></a>
+This is usually included in your distribution and is probably already installed.
+In Ubuntu or variants this library is libgettextpo-dev.
+If your distro is not Ubuntu or variant you can check it by running:
+```bash
+$ msgfmt --version
+```
+KVIrc will not complain if the command above is missing. It will just skip
+the creation of the translation files. See the CMake configuration output.
 
-### **GNU gettext (Optional)**
+### Perl (Optional)
 
-If you want the translations to non-English languages to work then you need the GNU gettext package. In particular KVIrc uses the msgfmt program.
+If you want to generate the on-line documentation you'll also need Perl.
 
-This is usually included in your distribution and is probably already installed. You can check it by running:
+Note: The way external software can embed Perl has changed between Perl version
+5.8 and 5.10. KVIrc should play nice with Perl as of version 5.004 and
+higher, but 5.10 is strongly recommended, since future updates can break
+backwards compatibility.
 
-`# msgfmt --version`
+If you want Perl scripting support to be compiled, you need a working Perl
+installation. Your libperl.so MUST be compiled with the multiplicity option.
+You can check it with:
+```bash
+$ perl -V
+```
 
-KVIrc will not complain if the command above is missing: it will just skip the creation of the translation files.
-If the command above fails then you need to install the gettext package if you want any language other than English.
+### OpenSSL (Optional)
 
-<a name="ssl"></a>
+If you want the secure socket layer (SSL) support to be compiled, you need
+the OpenSSL development library, in Ubuntu or variants its libssl-dev
 
-### **OpenSSL (Optional)**
+### GSM (Optional)
 
-If you want the secure socket layer (SSL) support to be compiled you need the OpenSSL library and headers (libssl.so and openssl/ssl.h).
+If you want DCC VOICE to support the gsm codec,
+you need a recent copy of libgsm. This is not strictly required
+at compile time since KVIrc will look for the library at run-time
+and only if the DCC VOICE with the gsm codec is requested.
+You can check for libgsm using the 'find' or 'locate' command.
+```bash
+0. $ find / -name libgsm*
 
-<a name="perl"></a>
+1. $ locate -i "libgsm*"
+```
+This library is included in most distributions.
+Some distros ship only the static version of the library `libgsm.a`.
+If the previous find or locate command returned something similar
+to `/usr/lib/libgsm.a`, you might create the shared library manually
+by running:
+```bash
+$ cd /usr/lib
+$ ld --whole-archive -shared -o libgsm.so.1 libgsm.a
+$ ln -s libgsm.so.1 libgsm.so
+$ ldconfig
+```
 
-### **Perl (Optional)**
+>**Notes:**
+>1. This won't work if the library was compiled without `-fPIE`.
+>2. Files in `/usr/lib` should really be managed by package manager of the distro.
+Whenever package containing libgsm.a upgrades, the manually created libgsm.so stays old.
+>3. The distribution can provide a better way to install libgsm.so.
+e.g. in Gentoo many packages have static-libs **USE** -flag which tells the package manager
+to install not only `*.so` files, but also `*.a` (which is kind of the reverse, but the point still stands)
 
-If you want to generate the on-line documentation you also need Perl: any version will do (I guess).
+### Phonon framework - (Preferred)
 
-If you want Perl scripting support to be compiled you need a working Perl installation. Your libperl.so MUST be compiled with the MULTIPLICITY option.
-You can check it with perl -V
-The way external software can embed Perl has changed between Perl version 5.8 and 5.10; KVIrc should play nice with Perl if >= 5.004, but 5.10 is strongly suggested, since future updates can break back compatibility.
+If you want the `/snd` plugin to play various audio formats,
+you either need the phonon framework, a running ESounD daemon,
+or a reasonably recent audiofile library. Without these KVIrc will be only able to play `*.au` files.
 
-<a name="sound"></a>
+You will need the dynamic linker interface library `libdl.so`.
 
-### **Sound System (Optional)**
+This is usually installed on your system, so don't care until configure
+complains about it. Some system have the interface builtin in `libc`. The
+configure script can detect this.
 
-If you want DCC VOICE to support the GSM codec, you need a recent copy of libgsm.
-This is not strictly required at compile time since KVIrc will look for the library at run-time, and only if the DCC VOICE with the GSM codec is requested.
-You can check for libgsm using the "find" command:
+## 5. Getting and updating the source code
 
-`# find / -name libgsm*`
+The K+ development code is located at https://github.com/bivious/k-plus
 
-On my system the output is:
+There are several ways to get K+'s source code, if you compile often,
+the best way is to clone the repository as this allows for the most flexibility.
+```bash
+$ mkdir /home/setup && cd /home/setup
+$ git clone https://github.com/bivious/k-plus.git
+```
+Keeping the git clone up-to-date is simple.
+```bash
+$ git pull --rebase origin master
+```
 
-`# /usr/lib64/libgsm.so`
+Clean the Git directory *of all files or directories* generated by you or by CMake or Make.
+*If you don't have anything you want to keep in the source directory*, this is recommended
+previous to configuring or compiling any updated Git clones.
 
-This library is included in most distributions. Some distros ship only the static version of the library "libgsm.a": if the previous find returned only something similar to "/usr/lib64/libgsm.a", you might create manually the shared archive by running:
+Benefits are reduced the chances of errors during the reconfiguration / compilation,
+If you experience any compile breakages or issues make sure this command is executed.
+```bash
+$ git clean -xfd
+```
+Alternatively if you prefer. you can download a tarball of the most recent  
+sources.
+```bash
+$ mkdir /home/setup && cd /home/setup
+$ wget https://github.com/bivious/k-plus/archive/master.tar.gz -O k-plus.git.tar.gz
+$ tar -zxvf k-plus.git.tar.gz
+```
 
-`# cd /usr/lib64
-# ld --whole-archive -shared -o libgsm.so.1 libgsm.a
-# ln -s libgsm.so.1 libgsm.so
-# ldconfig`
+>**Note:** To avoid loses of any ongoing development work when using this clean method, you can commit those changes.
+Another alternative is compile on another branch and pull any patches you wish to test to the compile branch.  
 
-If you don't have it installed at all, you might have a look in your distribution CD, or download it from the web
+## 6. Configuring KVIrc
 
-If you want the /snd plugin to play various audio formats you either need a running sound system like phonon, a running sound daemon like esd or a reasonably recent audiofile library. Without these KVIrc will be only able to play *.au files.
+Since KVIrc 4.2 uses CMake as build system, we have to use it to create
+the Makefile's rules for make program.
 
-</div>
+To do it, we encourage the "out-of-source" building: build all files  
+without dirtying the sources directory.
+```bash
+$ cd /home/setup && cd KVIrc
+$ mkdir build
+```
 
-<a name="configure"></a>
+In this way you have just created an out-of-source environment which is
+clean at the beginning and can be changed afterwards, as well as a clean
+source directory.
+```bash
+$ cd build
+$ cmake [your options] ..
+```
+>**Note:** The two trailing dots are required when you build out-of-source.
 
-# Configuring the Environment
+The CMake rules support some flags. If you don't specify them, CMake will
+try to guess a good environment for you.
 
-<div class="column1-unit">
-
-Since KVIrc 4.0 uses CMake as build system, we have to use it to create the Makefile's rules for make program.
-To do it, we encourage the "out-of-source" building: build all files without dirtying the sources directory.
-
-`# mkdir release
-# cd release
-# cmake [your options] ..`
-
-In this way you have just created an out-of-source environment useful to have a clean working directory.
-Note that the final dots are required or Cmake will NOT create the right environment.
-
-The CMake rules support some flags. If you don't specify them, CMake will try to make a good environment for you :)
 To use these flags, you have to pass a bool value or a string.
+e.g. To install KVIrc in `/usr` instead of `/usr/local` and to disable
+Phonon support, the command looks like:
+```bash
+$ cmake -DCMAKE_INSTALL_PREFIX=/usr -DWANT_PHONON=0 ..
+```
+When using the configuration flags below.
 
-For example, to install in /usr instead of /usr/local and disable Phonon support, the command would be:
+#### `-DWANT_DEBUG=` (default: OFF)
+When enabled, compiles the executable with debug symbols.
+Useful for reporting bugs and grabbing stacktraces where you experience a crash.
 
-`# cmake -DCMAKE_INSTALL_PREFIX=/usr -DWANT_PHONON=0 ..`
+>**Note:** An alternative better method is defining the build type by using:
 
-Here's a list with explanations:
+#### `-DCMAKE_BUILD_TYPE=` Supported options are: `None` `Debug` `Release` `RelWithDebInfo` `MinSizeRel`
 
-*   -DWANT_DEBUG (default: OFF)
-    When enabled, compiles the executable with debug symbols.
-    Useful to report bugs.
-*   -DWANT_STRIP (default: OFF)
-    Available only if debug is disabled, this flag disables objects stripping before installation.
-    (Object stripping discards symbols from object files, lowering their size on disk, at the expense of more complicated or rather impossible debugging.)
-*   -DWANT_VERBOSE(default: OFF)
-    Generate verbose output when compiling.
-*   -DCMAKE_INSTALL_PREFIX=PATH (default: a system-dependant directory)
-    It will install all stuff under /path directory
-*   -DLIB_SUFFIX=SUFFIX (default: empty)
-    It will install libkvilib and KVIrc modules under ${CMAKE_INSTALL_PREFIX}/lib${LIB_SUFFIX} directory. It defaults to an empty suffix. Mainly used for 64-bit distros (-DLIB_SUFFIX=64).
-*   -DMANDIR=DIRECTORY (default: $CMAKE_INSTALL_PREFIX/share/man)
-    This will install man pages to DIRECTORY.
-*   -DCOEXISTENCE (default: OFF)
-    If enabled, appends version information to KVIrc and libkvilib, so that different KVIrc versions can coexist in the same system.
-*   -DUSE_ENV_FLAGS (default: OFF)
-    When enabled, KVIrc install rules won't try to figure out and set CMAKE_C(XX)_FLAGS. Instead, it will let CMake use the ones from environment variables.
-    Activating this flag will override the value of -DWANT_DEBUG.
-*   -DCMAKE_INSTALL_PREFIX_INITIALIZED_TO_DEFAULT (default: OFF, not cached
-    This will re-initialize the installation path to a good default.
-    Following compilations should use the correct path value cached by CMake.
-    This flag is useful to solve OS X install problems.
-*   -DWANT_UNIVERSAL_BINARY (default: OFF)
-    Enables or disables the compilation of universal binaries for the OS X platform.
-*   -DWANT_PHONON (default: ON)
-    Enables or disables Phonon audio backend support.
-*   -DWANT_OSS (default: ON)
-    Enables or disables OpenSoundSystem audio backend support.
-    If disabled, audiofile support will be disabled as well
-*   -DWANT_AUDIOFILE (default: ON)
-    Enables or disables Audiofile audio backend support.
-*   -DWANT_ESD (default: ON)
-    Enables or disables ESounD audio backend support.
-*   -DWANT_QTDBUS (default: ON)
-    Enables or disables Qt-DBus support.
-*   -DWANT_QTWEBKIT (default: ON)
-    Enables or disables Qt-WebKit support.
-*   -DWANT_KDE4 (default: ON)
-    Enables or disables KDE4 support.
-*   -DWANT_SSL (default: ON)
-    Enables or disables the crypto functions support using OpenSSL.
-*   -DWANT_CRYPT (default: ON)
-    Enables or disables the cryptographic engines and the whole cryptography/text transformation support. Produces a slightly smaller executable
-*   -DWANT_IPV6 (default: ON)
-    Enables or disables the IPv6 support.
-    Even if you have a plain IPv4-only connection, you might want to keep the IPv6 support: you will be able to lookup IPv6 hostnames.
-*   -DWANT_TRANSPARENCY (default: ON)
-    This option enables or disables pseudo and real transparency support.
-    The pseudo transparency support makes the KVIrc windows look like semi-transparent (this is NOT real transparency: this is just a nice-looking hack). Transparency uses compositing and needs proper hardware support to work.
-    If KDE support is enabled, KVIrc will have an option that makes all windows use a faded KDE desktop background image as background. Without KDE support you will be able to choose a fake background image and use it as background. (You can still choose your desktop wallpaper: this will (more-or-less) work in all the window managers).
-    It is cool-looking but usually eats some memory and makes the executable slightly bigger, when enabled. Especially when moving objects around, CPU consumption may get high as well.
-    You can thus disable transparency here.
-*   -DWANT_PERL (default: ON)
-    Enables or disables Perl support.
-    You will not be able to use Perl scripts inside of KVIrc.
-    You still can execute Perl scripts outside of KVIrc, i.e. with the exec() command.
-    Note that Perl support will be checked anyway, and used to generate the documentation if present.
-*   -DWANT_PYTHON (default: ON)
-    Enables or disables python support.
-    You will not be able to use python scripts inside of KVIrc.
-*   -DWANT_IPC (default: ON)
-    Enables or disables support for inter-process communication.
-    You will be not able to send remote commands to running KVIrc sessions: this basically means that every time you run the KVIrc executable, a new session will be started.
-    If you don't use this switch, a new session will be started only if no session is running on the same display or "new session" has been forced by a commandline switch.
-    If a session is already running, the commandline will be passed to that session via IPC (X-event-based communication).
-    This option saves some KB of the KVIrc executable, so if you're really short in memory, you might use it, otherwise, IPC is a nice feature.
-*   -DWANT_GETTEXT (default: ON)
-    Enables or disables the use of GetText to generate translation files.
-*   -DWANT_DOXYGEN (default: ON)
-    Enables or disables developers docs generation through Doxygen.
-*   -DWANT_GSM (default: ON)
-    Enables or disables the usage of the GSM library. This will disable the DCC VOICE GSM codec but might help when the compilation stops complaining of something related to GSM :)
-*   -DWANT_IGNORE_SIGALARM (default: OFF)
-    Under Solaris, both usleep() and threads implementation are based on SIGALARM. KVIrc uses both, and this could lead to some spontaneous application quits. This option enables a workaround for this problem.
-*   -DWANT_DCC_VOICE (default: ON)
-    Enables or disables the DCC VOICE sound support. This might help if you have problems in compilation of src/modules/dcc/voice.cpp.
-    It will disable the sound support (and thus make DCC VOICE not usable).
-*   -DWANT_DCC_VIDEO (default: OFF)
-    Enables or disables EXPERIMENTAL DCC VIDEO support.
-*   -DWANT_OGG_THEORA (default: OFF)
-    Enables or disables EXPERIMENTAL Ogg/Theora Support for DCC video.
-*   -DWANT_DCC_CANVAS (default: OFF)
-    Enables or disables OBSOLETE DCC CANVAS support.
-*   -DWANT_MEMORY_PROFILE (default: OFF)
-    Enables or disables memory allocation profiling.
-    Don't set it, unless you are a developer and know what you are doing.
-    It will have high impact on executable size and most notably speed.
-    Please do not use this.
-*   -DWANT_MEMORY_CHECKS (default: OFF)
-    Enables or disables malloc() memory checks. This will print a nice message if your system goes out of memory.
-    It can't save you from buying new RAM, but at least you will know that your system went out of memory and it is not a proper KVIrc fault.
-    Most systems do actually already notice you when you are out of RAM (i.e. Linux and the OOM killer.)
-    Most probably you will not need to enable this flag.
-*   -DMANUAL_REVISION (default: empty)
-    Manually set a revision number if subversion is not found on your system.
-    This is useful mostly on windows.
-    Please do not specify useless information here, as it will make debugging harder and you won't profit from it.
-*   -DWANT_PIZZA (default: OFF)
-    Add some pizza for dinner :)
-*   -DWANT_BEER (default: OFF)
-    Add some beers to chat :)
-*   -DWANT_GTKSTYLE (default: OFF)
-    QGtkStyle is a QT backend that uses native Gtk widgets. In recent Gtk versions some insane choices are hardcoded and impossible to workaround (example: icons can't be shown in menus, label background color is fixed).
-    By default we disable QGtkStyle since it messes up with KVIrc internal theme engine creating bad problems (like unreadable white text on a white background).
-    Some users wants to use it anyway and sometimes we like to check if GTK developers quit smoking pot, so this option let you enable the QGtkStyle engine.
-    Please don't report any theme-related bug if you enabled this option: we already know it's broken, but nobody's gonna fix it.
+#### `-DWANT_STRIP=` (default: OFF)
+Available only if debug is disabled, this flag disables objects
+stripping before installation. (Object stripping discards symbols from object files, lowering their
+size on disk, at the expense of more complicated or rather impossible debugging.)
 
-</div>
+#### `-DWANT_VERBOSE=`(default: OFF)
+Generate verbose output when compiling.
+>**Note:** with **gmake** this will be deactivated when using a job setting higher than 1.
+i.e., `make -j2` will *not* show verbose compilation output.
 
-<a name="interactive"></a>
+#### `-DCMAKE_INSTALL_PREFIX=PATH 0` (default: a system-dependent directory)
+This will install all stuff under PATH directory.
 
-# Interactive Mode
+#### `-DLIB_SUFFIX=SUFFIX=` (default: empty)
+This will install libkvilib and KVIrc modules to `${CMAKE_INSTALL_PREFIX}/lib${LIB_SUFFIX}`
+directory. It defaults to an empty suffix.  
+Mainly used for x86_64 architectures.
 
-<div class="column1-unit">
+#### `-DMANDIR=DIRECTORY=` (default: `$CMAKE_INSTALL_PREFIX/share/man`)
+This will install man pages to DIRECTORY.
 
-The CMake build system provide also an interactive mode to configure the environment before compiling.
-Again, we encourage the "out-of-source" building: build all files without dirtying the sources directory.
+#### `-DWANT_COEXISTENCE=` (default: OFF)
+If enabled, appends version information to KVIrc and libkvilib, so that
+different KVIrc versions can co-exist on the same system.
 
-`# mkdir release
-# cd release
-# ccmake ..`
+#### `-DWANT_ENV_FLAGS=` (default: OFF)
+When enabled, KVIrc install rules won't try to figure out and set
+`CMAKE_C(XX)_FLAGS`. Instead, it will let CMake use the ones taken
+from environment variables.
+Activating this flag will override the value of `-DWANT_DEBUG`.
 
-Now you're in interactive mode, just follow the instructions on screen to configure your compilation environment.
+#### `-DCMAKE_INSTALL_PREFIX_INITIALIZED_TO_DEFAULT=` (default: OFF, not cached)
+This will re-initialize the installation path to a good default.
+Following compilations should use the correct path value cached by CMake.
+This flag is useful to solve macOS install problems.
 
-</div>
+>**Note:** `-DWANT_UNIVERSAL_BINARY=` support [was removed](9322d59).
 
-<a name="compile"></a>
+#### `-DWANT_PHONON=` (default: ON)
+Enables or disables Phonon audio backend support.
 
-# Compiling
+#### `-DWANT_OSS=` (default: ON)
+Enables or disables OpenSoundSystem audio backend support.
+If disabled, audiofile support will be disabled as well.
 
-<div class="column1-unit">
+#### `-DWANT_AUDIOFILE=` (default: ON)
+Enables or disables audiofile audio backend support.
 
-This step is easy :)
+#### `-DWANT_ESD=` (default: ON)
+Enables or disables ESounD audio backend support.
+
+#### `-DWANT_QTDBUS=` (default: ON)
+Enables or disables Qt D-Bus support.
+
+#### `-DWANT_QTWEBKIT=` (default: ON)
+Enables or disables Qt WebKit support.
+
+#### `-DWANT_KDE=` (default: ON)
+Enables or disables KDE support. The KDE version used
+depends on the Qt version used. Qt5 implies KDE5.
+
+#### `-DWANT_OPENSSL=` (default: ON)
+Enables or disables the cryptographic functions support using OpenSSL.
+
+#### `-DWANT_CRYPT=` (default: ON)
+Enables or disables the cryptographic engines and the whole cryptography / text
+transformation support. Produces a slightly smaller executable.
+You will lack features, though.
+
+#### `-DWANT_IPV6=` (default: ON)
+Enables or disables the IPv6 support.
+Even if you have a plain IPv4-only connection, you might want to
+keep the IPv6 support. This way you will be able to resolve
+IPv6 hostnames.
+
+#### `-DWANT_TRANSPARENCY=` (default: ON)
+This option enables or disables pseudo and real transparency support.
+The pseudo-transparency support makes the KVIrc windows
+look like semi-transparent (this is NOT real transparency, it is
+just a neat-looking hack). Transparency uses compositing and needs
+proper hardware support to work.
+
+If KDE support is enabled, KVIrc will have an option that
+makes all windows use a faded KDE desktop background image
+as background. Without KDE support you will be able to choose
+a fake background image and use it as background. (You can still
+choose your desktop wallpaper, this will (more-or-less) work with
+all window managers).
+
+It is cool-looking but usually eats some memory and makes the
+executable slightly bigger, when enabled. Especially when moving
+objects around, CPU consumption may get high as well.
+You can thus disable transparency here.
+
+#### `-DWANT_GTKSTYLE=` (default: OFF)
+**QGtkStyle** is a Qt backend that uses native GTK widgets.
+By default we disable **QGtkStyle** since it interferes with KVIrc's internal
+theme engine and there maybe some unwanted styling that you may consider broken.
+Some users want to use it anyway. Please don't report any theme-related bug
+if you enabled this option: we already know it's limitations and issues.
+For further information / discussion see: https://github.com/kvirc/KVIrc/issues/2117
+
+#### `-DWANT_PERL=` (default: ON)
+Enables or disables Perl support.
+You will not be able to use Perl scripts inside of KVIrc.
+You still can execute Perl scripts outside of KVIrc, i.e. with
+the exec() command.
+Note: Perl support will be checked anyway, and used to generate
+the documentation if present.
+
+#### `-DWANT_PYTHON=` (default: ON)
+Enables or disables python support.
+You will not be able to use Python scripts inside of KVIrc.
+
+#### `-DWANT_IPC=` (default: ON)
+Enables or disables support for inter-process communication.
+You will not be able to send remote commands to running
+KVIrc sessions. This basically means that every time you run
+the KVIrc executable, a new session will be started.
+If you don't use this switch, a new session will be started
+only if no session is running on the same display or
+"new session" has been forced by a command-line switch.
+If a session is already running, the command-line will be
+passed to that session via IPC (X-event-based communication).
+This option saves the KVIrc executable some KByte in size,
+so if you're really, really short in memory, you might use it,
+otherwise, IPC is a nice feature.
+
+#### `-DWANT_GETTEXT=` (default: ON)
+Enables or disables the use of GetText to generate translation files.
+
+#### `-DWANT_DOXYGEN=` (default: ON)
+Enables or disables developers docs generation through Doxygen.
+
+#### `-DWANT_GSM=` (default: ON)
+Enables or disables the usage of the GSM library. This will
+disable the DCC VOICE GSM codec but might help when the
+compilation stops complaining of something related to GSM. :)
+
+#### `-DWANT_IGNORE_SIGALARM=` (default: OFF)
+Under Solaris, both `usleep()` and `threads` implementation are based on
+`SIGALARM`. KVIrc uses both, and this could lead to some spontaneous
+application quits. This option enables a workaround for this problem.
+
+#### `-DWANT_DCC_VOICE=` (default: ON)
+Enables or disables the DCC VOICE sound support. This might help
+if you have problems in compilation of `src/modules/dcc/voice.cpp`.
+It will disable the sound support (and thus render DCC VOICE unusable).
+
+#### `-DWANT_DCC_VIDEO=` (default: OFF)
+Enables or disables EXPERIMENTAL DCC VIDEO support.
+
+#### `-DWANT_OGG_THEORA=` (default: OFF)
+Enables or disables EXPERIMENTAL Ogg / Theora Support for DCC video.
+
+#### `-DWANT_DCC_CANVAS=` (default: OFF)
+Enables or disables the Obsolete DCC CANVAS support.
+
+#### `-DWANT_SPELLCHECKER=` (default: ON)
+Compile Spell-Checker Support.
+
+>**Note:** If libenchant development package is installed,
+this option is automatically enabled during configuration.
+
+#### `-DWANT_MEMORY_PROFILE=` (default: OFF)
+Enables or disables memory allocation profiling.
+Don't set it, unless you are a developer and know what you are doing.
+It will have high impact on executable size and most notably speed.
+Please do not use this.
+
+#### `-DWANT_MEMORY_CHECKS=` (default: OFF)
+Enables or disables `malloc()` memory checks. This will print a nice
+message if your system goes out of memory.
+It can't save you from buying new RAM, but at least you will know that
+your system went out of memory and it is not a proper KVIrc fault.
+Most systems do actually already notice you when you are out of RAM
+(i.e. Linux and the OOM killer.)
+Most probably you will not need to enable this flag.
+
+#### `-DMANUAL_REVISION=` (default: empty)
+Manually set a revision number if subversion is not found on your system.
+This is useful mostly on windows.
+Please do not specify useless information here, as it will make
+debugging harder and you won't profit from it.
+
+#### `-DWANT_PIZZA=` (default: OFF)
+Add some pizza for dinner. :)
+
+#### `-DWANT_BEER=` (default: OFF)
+Add some beers to chat. :)
+
+## 7. Interactive CMake KVIrc configuration
+
+The CMake build system provide also an interactive mode to configure
+the environment before compiling.
+Again, we encourage the "out-of-source" building: build all files
+without dirtying the sources directory.
+```bash
+$ mkdir build
+$ cd build
+$ ccmake ..
+```
+Now you're in interactive mode, just follow the instructions on screen
+to configure your compilation environment.
+
+## 8. Compiling KVIrc
+
+This step is easy:
 Cross your fingers and run:
+```bash
+0. $ make
+```
 
-`# make`
+If you have a multiprocessor or multicore machine then you can use -jN
+to speed up the compilation.
+```bash
+1. $ make -j4
+```
+If your make is not a GNU make (this happens on FreeBSD for example) you
+should use `gmake` instead.
+The compilation process will take from 2-3 minutes to several hours
+depending on the machine capabilities and load.
+If you have a slow old CPU but have a couple of computers in a LAN you might
+consider using `distcc` to distribute the compilation.
 
-If your make is not a GNU make (this happens on FreeBSD for example) you should use "gmake" instead.
-The compilation process will take from 3-4 minutes to some hours depending on the machine capabilities and load.
-If you have a slow cpu but have a couple of computers in a LAN you might consider using distcc to distribute the compilation.
+Once the compilation has finished successfully, run:
+```bash
+$ sudo make install
+```
+Same as above: use `gmake install` if your make is not GNU make.
 
-Once the compilation has been successful, run:
+This will install the executable in `/usr/local/bin` (if you haven't
+specified a different `-DCMAKE_INSTALL_PREFIX=` option in the CMake rules),
+the libraries in `/usr/local/lib` (if you don't have specified a different
+`-DLIB_SUFFIX` option in the CMake rules) and the shared data in
+`/usr/local/share/kvirc`.
 
-`# make install`
+Make sure that `/usr/local/lib` is in your `/etc/ld.so.conf`. If it isn't,
+put it in there and run:
+```bash
+$ sudo ldconfig
+```
+If you have decided to use the KDE support the installation might have
+placed all these files in your `$KDEDIR` tree instead of `/usr/local`.
+In this case you should be OK since KDE requires its library dir to be
+in `/etc/ld.so.conf`.
 
-Same as above: use "gmake install" if your make is not GNU make.
+## 9. Compiling on macOS
 
-This will install the executable in /usr/local/bin (if you don't have specified a different -DCMAKE_INSTALL_PREFIX option in the Cmake rules), the libraries in /usr/local/lib (if you don't have specified a different -DLIB_SUFFIX option in the Cmake rules) and the shared data in /usr/local/share/kvirc.
+There is a detailed compilation and installation HOW-TO for macOS systems
+located in the doc directory. It's named INSTALL-MacOS.txt.
 
-Make sure that /usr/local/lib is in your /etc/ld.so.conf , if it isn't there, put it there and run:
+## 10. Compiling on Windows
 
-`# ldconfig`
+There is a detailed compilation and installation HOW-TO for Win32 and Win64 systems
+located in the doc directory. They're named INSTALL-Win32.txt and INSTALL-Win64.txt.
 
-If you have decided to use the KDE support the installation might have placed all these files in your $KDEDIR tree instead of /usr/local.
-In this case you should be OK since KDE requires its library dir to be in /etc/ld.so.conf
+## 11. Creating a KVIrc package
 
-</div>
+CMake supports `DESTDIR` argument.  
+So, if you want to make a package for your distribution, you simply have to pass
+it at "make install" stage: your install files will go to the chosen path.
+```bash
+$ make install DESTDIR=/tmp/kvirc-4.9
+```
 
-<a name="compile-mac"></a>
+After this step, just follow your distribution's rules to make a good  
+package for the distro you're running.
 
-# Compiling on OS X
+Alternatively, you can try the experimental CPack support included in
+`CMakelist.txt` to build a package. In this case, please refer to the [CPack
+documentation](https://cmake.org/Wiki/CMake:Packaging_With_CPack).
 
-<div class="column1-unit">
-
-There is a detailed compilation and installation how-to for OS X systems located in the doc/ directory. It's named INSTALL-MacOS.txt
-
-</div>
-
-<a name="compile-win"></a>
-
-# Compiling on Win32
-
-<div class="column1-unit">
-
-There is a detailed compilation and installation how-to for Win32 systems located in the doc/ directory. It's named INSTALL-Win32.txt
-
-</div>
-
-<a name="hacker"></a>
-
-# Hacker-level Installation
-
-<div class="column1-unit">`# mkdir release && cd release
-# cmake ..
-# make install`</div>
-
-<a name="package"></a>
-
-# Creating a KVIrc Package
-
-<div class="column1-unit">
-
-CMake supports DESTDIR argument.
-So, if you want to make a package for your distro, you simply have to pass it at "make install" stage: your install files will go to the chosen path.
-The syntax is:
-
-`# make install DESTDIR=/tmp/kvirc-4.0`
-
-After this step, just follow your distribution's rules to make a good package for the distro you're running.
-
-Alternatively, you can try the experimental CPack support included in CMakeLists.txt to build a package: in this case, please refer to the CPack documentation.
-
-</div>
-
-# Have fun!
-
-<div class="column1-unit">`# kvirc &`
-
-That's all folks.
-
-</div>
+**[:arrow_up: GOTO TOP](#preface)**
 
 <!-- WIKI IMAGES -->
-[img-construction]: https://github.com/kvirc/KVIrc/wiki/images/construction.png
+[img-broom]: https://github.com/bivious/k-plus/wiki/images/construction.png

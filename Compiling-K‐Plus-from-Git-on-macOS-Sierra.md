@@ -1,12 +1,14 @@
+### instructions
+
 1. Install [Homebrew](http://brew.sh/) if you haven’t already. This will also install the _Xcode Command Line Tools_ (llvm/clang, make, etc). There’s no need to install Xcode from the App Store.
 
-2. Install CMake and Qt 5 from Homebrew.
+2. Install CMake and Qt5 from Homebrew.
 
  `brew install cmake`
 
  `brew install qt5`
 
-3. Download the KVIrc source tree with git and create the `build` folder as usual. git was already installed alongside Homebrew.
+3. Download the K+ source tree with git and create the `build` folder as usual. Git was already installed alongside Homebrew.
 
 4. Run CMake, telling it where Qt is installed:
 

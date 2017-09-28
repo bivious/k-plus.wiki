@@ -1,8 +1,20 @@
-#### Introduction
+<!-- Dont remove this entry, in case its needed in future, just comment it out -->
+>## ![img-broom][img-broom] Contents of this page may need cleanup or updating.
+## Preface
+
+Here you can a read a small tutorial on namespaces that we hope you will find helpful. If there is some information
+you think is missing or in error, feel free to edit this page and improve upon its entries.
+
+Thank you and have fun ;)
+
+The K+ Team
+
+##Introduction
+
 Sometimes you create server or channel specific aliases that are only meant for a specific use.  
 To aid with personal organization, you may use namespaces to help you keep things tidy.
 
-##### How to 
+##### How to
 :mans_shoe: First, in the alias editor, you create the namespace by right-clicking the alias list:
 
 ![screen shot 2015-10-29 at 09 36 34](https://cloud.githubusercontent.com/assets/1001553/10813645/d33fd564-7e20-11e5-9343-5be9efa938a8.png)
@@ -28,3 +40,8 @@ To aid with personal organization, you may use namespaces to help you keep thing
 :mans_shoe: And then you execute it using the syntax `/mynamespace::myalias`:
 
 ![screen shot 2015-10-29 at 09 38 14](https://cloud.githubusercontent.com/assets/1001553/10813666/f15a11fe-7e20-11e5-8f62-7eb239127c68.png)
+
+**[:arrow_up GOTO TOP](#preface)**
+
+<!-- WIKI IMAGES -->
+[img-broom]: https://github.com/bivious/k-plus/wiki/images/broom.png

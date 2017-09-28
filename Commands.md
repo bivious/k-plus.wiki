@@ -1,11 +1,27 @@
+<!-- Dont remove this entry, in case its needed in future, just comment it out -->
 >## ![img-construction][img-construction] denote new commands since after version 4.2 in **bold** or some icon marker.
+## Preface
 
-***
-Table of contents
+Here you can find a collection of K+ commands that we hope you will find helpful. If there is some information
+you think is missing or in error, feel free to edit this page and improve upon its entries.
 
-[A](#a) 	[B](#b) 	[C](#c) 	[D](#d) 	[E](#e) 	[F](#f) 	[G](#g) 	[H](#h) 	[I](#i) 	[J](#j) 	[K](#k) 	[L](#l) 	[M](#m) 	[N](#n) 	[O](#o) 	[P](#p) 	[Q](#q) 	[R](#r) 	[S](#s) 	[T](#t) 	[U](#u) 	[V](#v) 	[W](#w) 	[X](#x) 	[Y](#y) 	[Z](#z)
-***
+Thank you and have fun ;)
 
+The K+ Team
+
+## Table of contents
+**[A](#a) 	[B](#b) 	[C](#c) 	[D](#d) 	[E](#e) 	[F](#f) 	[G](#g) 	[H](#h) 	[I](#i) 	[J](#j) 	[K](#k) 	[L](#l) 	[M](#m) 	[N](#n) 	[O](#o) 	[P](#p) 	[Q](#q) 	[R](#r) 	[S](#s) 	[T](#t) 	[U](#u) 	[V](#v) 	[W](#w) 	[X](#x) 	[Y](#y) 	[Z](#z)**
+
+<!-- Table Markdown Notes -->
+<!-- left align   | :---- | -->
+<!-- right align  | ----: | -->
+<!-- center align | :---: | -->
+
+<!-- TODO Turn this into tables do we need version?
+| Command                   | Description                    | Version Added |
+| :------------------------ | :----------------------------- | :------------- |
+| about.kvirc               | Shows the About KVIrc dialog   |                |
+-->
 
 ## A
 * about.kvirc	Shows the About KVIrc dialog
@@ -410,7 +426,8 @@ Table of contents
 * window.splitView	Splits the view of a channel window
 * window.undock	Undocks a window
 * window.unsplitView	Unsplits the view of a channel window
-***
+
+**[:arrow_up: GOTO TOP](#preface)**
 
 <!-- WIKI IMAGES -->
-[img-construction]: https://github.com/kvirc/KVIrc/wiki/images/construction.png
+[img-construction]: https://github.com/bivious/k-plus/wiki/images/construction.png

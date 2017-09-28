@@ -14,3 +14,23 @@ To keep things simple this KVIrc set license is same as original http://creative
 Any other images are copyright of un1versal © 2012 - 2015
 Usage outside the KVIrc project is restricted, especially to wodim.
 Any modification are also restricted especially to wodim.
+
+--------------------------------------------------------------------------------
+
+28 Sep 2017 17:55:11
+
+The K+ project under the Bivious GitHub Organization acknowledges and hereby honours the terms set in the
+http://creativecommons.org/licenses/by/3.0/us/ licence and attributes due credit to author(s)
+known as fatcow (for the farmfresh icon set) and author un1versal's changes, additions and remixes carried out to
+the work(s) for the KVIrc project this licence encompasses.
+
+Remixes, additions and changes carried out by Bivious or the K+ project added to the K+ wiki at this time
+or in future are hereby released under same (CC BY 3.0 US) under the terms it defines.
+Any changes will be duly noted with date added at such time they are published.
+
+Bivious and the K+ project reserves the right to licence any original materials
+outside the scope of the above mentioned works.
+
+On behalf of Bivious and the K+ Project
+
+the-joker <th3-j0k3r at protonmail dot com>
