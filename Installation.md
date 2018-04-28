@@ -1,4 +1,4 @@
-<!-- Dont remove this entry, in case its needed in future, just comment it out
+<!-- Don't remove this entry, in case its needed in future, just comment it out
 >## ![img-broom][img-broom] Contents of this page may need cleanup or updating.
 -->
 ## Preface
@@ -606,8 +606,10 @@ in `/etc/ld.so.conf`.
 
 ## 9. Compiling on macOS
 
-There is a detailed compilation and installation HOW-TO for macOS systems
-located in the doc directory. It's named INSTALL-MacOS.txt.
+* See the detailed compilation and installation HOW-TO for macOS systems
+in source doc directory [INSTALL-macOS.txt](https://github.com/bivious/k-plus/blob/master/doc/INSTALL-macOS.txt).
+* See the detailed compilation and installation [HOW-TO for macOS systems
+in the K+ Wiki](https://github.com/bivious/k-plus/wiki/Compiling-K%E2%80%90Plus-from-Git-on-macOS-Sierra)
 
 ## 10. Compiling on Windows
 
