@@ -4,20 +4,30 @@
 
 2. Install CMake and Qt5 from Homebrew.
 
- `brew install cmake`
+```
+    $ brew install cmake
 
- `brew install qt5`
+    $ brew install qt5
+```
+
 
 3. Download the K+ source tree with git and create the `build` folder as usual. Git was already installed alongside Homebrew.
 
 4. Run CMake, telling it where Qt is installed:
 
- `ccmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/ ..`
+```
+    $ ccmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/ ..
+```
 
  This folder might change in the future, Homebrew tells you where Qt 5 is going to be installed, so just read its output.
 
 5. Compile and install as usual.
 
-`make install` creates an .app bundle in the `build` folder with all necessary dependencies. To launch it, double click it. To “install” it, drag it to the Applications folder, but this is not necessary.
+```
+    $ make install
+```
+This creates an `.app` bundle in the `build` folder with all necessary dependencies.  
+* To *launch* it, double click it.  
+* To *install* it, drag it to the Applications folder, but this is not necessary.
 
-You can redistribute this bundle to other users and they’ll be able to install it right away. Remember, though, that an .app bundle is actually a folder, so you’ll need to compress it first—right clicking it and clicking “Compress” will be enough.
+You can redistribute this bundle to other users and they’ll be able to install it right away. Remember, though, that an `.app` bundle is actually a folder, so you’ll need to compress it first—right clicking it and clicking *Compress* will be enough.
